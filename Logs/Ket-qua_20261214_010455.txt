@@ -1,0 +1,14 @@
+﻿Setup-PC 2026.12.13-fix2 | DESKTOP-S8745VC | Mode=Plan | 2026-12-14 01:05
+Log day du: D:\Wd\Setup\Logs\Setup-PC_20261214_010455_19916.log
+
+VIEC LAM TAY:
+- HEVC playback is not installed. The free OEM package is delisted. Either put a legal HEVC .appx in payload and run with -AllowSideload, or buy HEVC Video Extensions (9NMZLZ57R3T7) from the Store with -IncludePaidStore.
+- Visual Studio was not detected. Nothing was installed because only existing components were requested.
+- Windows Kits was not detected. Install the Windows SDK only if you need it.
+- Virtualization left unchanged. If Vanguard blocks Valorant, run with -ValorantSafe. If you need WSL2/Docker, run with -EnableWSL (may conflict with Vanguard).
+- ZIP files still open with Windows CompressedFolder because .zip is protected by UserChoice. To use 7-Zip: right-click a .zip > Open with > Choose another app > 7-Zip > Always.
+- GenOffice now handles .xlsx/.pptx through repaired ASC.* ProgIds. Verify that GenOffice opens both formats correctly; revert with the registry backups if it does not.
+- Set Chrome as the default browser in Settings > Apps > Default apps (protocol http).
+- Set Chrome as the default browser in Settings > Apps > Default apps (protocol https).
+- SetUserFTA Personal 1.8.3 is blocked by AppDefaultHashRotation/UserChoiceLatest on this Windows build. Registry fallbacks and Open With entries were applied instead. Verify defaults in Settings > Apps > Default apps; a licensed SetUserFTA 2.x or manual selection is required for locked extensions.
+- Windows may still show "How do you want to open this file?" for extensions protected by UserChoice. Choose the app once and tick "Always".

@@ -1,0 +1,4 @@
+﻿"Name","Status","Detail"
+"Root","Planned","Tạo D:\Wd\06-gguf"
+"Bionic","NotApplicable","Chưa có settings.json của Bionic; mở ứng dụng lần đầu rồi chạy lại."
+"Models junction","Planned","C:\Users\KhongKhang\.lmstudio\models -> D:\Wd\06-gguf"

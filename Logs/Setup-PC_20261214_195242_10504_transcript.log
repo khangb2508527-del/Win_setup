@@ -1,0 +1,560 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214195244
+Username: DESKTOP-S8745VC\KhongKhang
+RunAs User: DESKTOP-S8745VC\KhongKhang
+Configuration Name: 
+Machine: DESKTOP-S8745VC (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\Wd\Setup\Setup-PC.ps1 -Mode Plan -NoPrompt
+Process ID: 10504
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==============================================================================
+  Setup-PC - Windows 11 configuration
+==============================================================================
+[19:52:44] STEP  Setup-PC - Windows 11 configuration
+[19:52:44] INFO  Version: 2026.12.14-r1
+[19:52:44] INFO  Computer: DESKTOP-S8745VC
+[19:52:44] INFO  User: KhongKhang
+[19:52:44] INFO  Admin: False  Mode: Plan  Online: True  PowerShell: 5.1.26100.10248
+[19:52:44] INFO  AppMode: Install  Profile: Current  Keys: <profile>
+[19:52:44] INFO  Log: D:\Wd\Setup\Logs\Setup-PC_20261214_195242_10504.log
+[19:52:44] INFO  Backup: D:\Wd\Setup\Backup\20261214_195242
+[19:52:44] INFO  Setup data: D:\Wd\Setup
+[19:52:44] INFO  WD root: D:\Wd
+[19:52:46] WARN  Package check - changed: Setup-PC.ps1
+[19:52:46] WARN  Package check - changed: setup-settings.json
+[19:52:46] OK    winget: C:\Users\KhongKhang\AppData\Local\Microsoft\WindowsApps\winget.exe
+[19:52:46] INFO  Payload folder not present: D:\Wd\Setup\payload
+
+==============================================================================
+  Portable app folders
+==============================================================================
+[19:52:46] STEP  Portable app folders
+[19:52:46] INFO  No portable app folder is present yet.
+
+==============================================================================
+  Backup
+==============================================================================
+[19:52:46] STEP  Backup
+[19:52:47] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[19:52:47] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Roaming\GHelper
+[19:52:47] INFO  G-Helper config: C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[19:52:50] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[19:52:50] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\EVKey
+[19:52:50] INFO  EVKey newest setting.tree: C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[19:52:50] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\settings.json
+[19:52:50] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\second-screen-rule.json
+[19:52:50] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\remote-config.json
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.7z
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.rar
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.zip
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.7z
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.rar
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.zip
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Sheet.12
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Show.12
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\Word Document
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\PDF Document
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.docx
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.xlsx
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.pptx
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.pdf
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Classes\.html
+[19:52:50] INFO  DRYRUN export registry HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+[19:52:50] INFO  DRYRUN: backup would be written to the folder above.
+
+==============================================================================
+  XML overrides (script wins over autounattend.xml)
+==============================================================================
+[19:52:50] STEP  XML overrides (script wins over autounattend.xml)
+Desktop: D:\Wd\PC\Desktop -> D:\Wd\PC\Desktop
+Downloads: D:\Wd\PC\Downloads -> D:\Wd\PC\Downloads
+
+==============================================================================
+  Valorant junction (D:\Wd\05-Games\Riot Games -> C:\Riot Games)
+==============================================================================
+[19:52:51] STEP  Valorant junction (D:\Wd\05-Games\Riot Games -> C:\Riot Games)
+
+Key        Description
+---        -----------
+Hibernate  Bật Hibernate đầy đủ; giữ nguyên Fast Startup
+Power      Balanced; màn hình 30 phút, Sleep tắt (không bao giờ), CPU 5–100% trên điện và pin (chỉ laptop)
+PowerMenu  Hiện Hibernate; ẩn mục Sleep/Lock; nút nguồn dùng Hibernate; gập màn hình không làm gì (chỉ laptop)
+TimeFormat Đồng hồ 24 giờ cho tài khoản đang dùng
+Hotspot    BFE, Windows Connection Manager, ICS và Mobile Hotspot theo mã gốc
+Network    TCP autotuning normal, RSS; DNS
+TimeSync   Múi giờ Việt Nam UTC+7; Windows Time và NTP Cloudflare/Windows
+RtcUtc     Đồng hồ phần cứng UTC cho máy chủ bộ Setup
+DataAcl    Cấp Modify cho tài khoản hiện tại ở gốc ổ dữ liệu NTFS/ReFS, bỏ ổ Windows; không chạy /T
+
+
+Báo cáo: D:\Wd\Setup\Logs\Setup-PC_20261214_195242\system_20261214_195251_676-397a74\report.html
+Setup | Plan | Current | 110 ứng dụng
+Chế độ online: ứng dụng có gói chỉ dùng winget/msstore; bộ cài kèm chỉ dành cho ứng dụng không có gói online.
+[1/110] Microsoft.AppInstaller
+  Xem trước
+[2/110] Microsoft.DotNet.DesktopRuntime.10
+  Xem trước
+[3/110] Microsoft.DotNet.DesktopRuntime.8
+  Xem trước
+[4/110] Microsoft.VCRedist.2005.x86
+  Xem trước
+[5/110] Microsoft.VCRedist.2008.x64
+  Xem trước
+[6/110] Microsoft.VCRedist.2008.x86
+  Xem trước
+[7/110] Microsoft.VCRedist.2010.x64
+  Xem trước
+[8/110] Microsoft.VCRedist.2010.x86
+  Xem trước
+[9/110] Microsoft.VCRedist.2012.x64
+  Xem trước
+[10/110] Microsoft.VCRedist.2012.x86
+  Xem trước
+[11/110] Microsoft.VCRedist.2013.x64
+  Xem trước
+[12/110] Microsoft.VCRedist.2013.x86
+  Xem trước
+[13/110] Microsoft.VCRedist.2015+.x64
+  Xem trước
+[14/110] Microsoft.VCRedist.2015+.x86
+  Xem trước
+[15/110] Apple Mobile Device Support
+  Xem trước
+[16/110] Rufus
+  Xem trước
+[17/110] Visual C++ 2005 (x64)
+  Xem trước
+[18/110] 7-Zip
+  Xem trước
+[19/110] Android Studio
+  Xem trước
+[20/110] Antigravity
+  Xem trước
+[21/110] Apple Devices
+  Xem trước
+[22/110] Apple.iTunes
+  Xem trước
+[23/110] AV1 Video Extension
+  Xem trước
+[24/110] AVC Encoder Video Extension
+  Xem trước
+[25/110] Bionic
+  Xem trước
+[26/110] Brave.Brave
+  Xem trước
+[27/110] Bun
+  Xem trước
+[28/110] ChatGPT
+  Xem trước
+[29/110] Codex CLI
+  Xem trước
+[30/110] CrystalDewWorld.CrystalDiskInfo
+  Xem trước
+[31/110] Discord
+  Xem trước
+[32/110] Dolby Access
+  Xem trước
+[33/110] FFmpeg Shared
+  Xem trước
+[34/110] G-Helper (ASUS)
+  Xem trước
+[35/110] Git.Git
+  Xem trước
+[36/110] Google Chrome
+  Xem trước
+[37/110] Guru3D.MSIAfterburner
+  Xem trước
+[38/110] Guru3D.RTSS
+  Xem trước
+[39/110] HEIF Image Extensions
+  Xem trước
+[40/110] Hermes Desktop (Nous Research)
+  Xem trước
+[41/110] Intel Graphics Software
+  Xem trước
+[42/110] Internet Download Manager (IDM)
+  Xem trước
+[43/110] KopiaUI
+  Xem trước
+[44/110] LLVM
+  Xem trước
+[45/110] LLVM MinGW (UCRT runtime)
+  Xem trước
+[46/110] LM Studio
+  Xem trước
+[47/110] LocalSend
+  Xem trước
+[48/110] Microsoft Defender
+  Xem trước
+[49/110] Microsoft Photos
+  Xem trước
+[50/110] Microsoft.DotNet.Native.Runtime
+  Xem trước
+[51/110] Microsoft.DotNet.SDK.8
+  Xem trước
+[52/110] Microsoft.Edge
+  Xem trước
+[53/110] Microsoft.Outlook
+  Xem trước
+[54/110] Microsoft.UI.Xaml.2.8
+  Xem trước
+[55/110] Microsoft.VCLibs.14
+  Xem trước
+[56/110] Microsoft.VCLibs.Desktop.14
+  Xem trước
+[57/110] Microsoft.VisualStudio.2022.BuildTools
+  Xem trước
+[58/110] Microsoft.WindowsADK
+  Xem trước
+[59/110] Microsoft.WindowsAppRuntime.1.8
+  Xem trước
+[60/110] Microsoft.WindowsAppRuntime.2
+  Xem trước
+[61/110] Microsoft.WindowsSDK.10.0.26100
+  Xem trước
+[62/110] Microsoft.WindowsTerminal
+  Xem trước
+[63/110] MiniTool.PartitionWizard.Free
+  Xem trước
+[64/110] MIXLINE
+  Xem trước
+[65/110] MPEG-2 Video Extension
+  Xem trước
+[66/110] MyASUS
+  Xem trước
+[67/110] Node.js (Current)
+  Xem trước
+[68/110] Nvidia.PhysX
+  Xem trước
+[69/110] OBS Studio
+  Xem trước
+[70/110] PawnIO
+  Xem trước
+[71/110] Python.Python.3.14
+  Xem trước
+[72/110] Rclone
+  Xem trước
+[73/110] REALiX.HWiNFO
+  Xem trước
+[74/110] Realtek Audio Control
+  Xem trước
+[75/110] RevoUninstaller.RevoUninstallerPro
+  Xem trước
+[76/110] Rustup (Rust toolchain installer)
+  Xem trước
+[77/110] Snipping Tool
+  Xem trước
+[78/110] Telegram.TelegramDesktop
+  Xem trước
+[79/110] UltraViewer
+  Xem trước
+[80/110] Visual Studio Code
+  Xem trước
+[81/110] VLC media player
+  Xem trước
+[82/110] Windows Calculator
+  Xem trước
+[83/110] Windows Media Player
+  Xem trước
+[84/110] Windows Notepad
+  Xem trước
+[85/110] Windows Subsystem for Linux
+  Xem trước
+[86/110] Zalo
+  Xem trước
+[87/110] Zenith (Makoto Arai — benchmark)
+  Xem trước
+[88/110] Zoom.Zoom
+  Xem trước
+[89/110] Equalizer APO
+  Xem trước
+[90/110] Peace (Equalizer APO)
+  Xem trước
+[91/110] 3uTools
+  Xem trước
+[92/110] ASUS System Control Interface 3.1.64
+  Xem trước
+[93/110] ATK HUB
+  Xem trước
+[94/110] EternalMonitor
+  Xem trước
+[95/110] FiiO USB DAC Driver 6.16
+  Xem trước
+[96/110] GenOffice (Genspark)
+  Xem trước
+[97/110] iot_driver (thiết bị ngoại vi)
+  Xem trước
+[98/110] NVIDIA App
+  Xem trước
+[99/110] SensorOverlay (portable)
+  Xem trước
+[100/110] Virtual Display Driver
+  Xem trước
+[101/110] Steam
+  Xem trước
+[102/110] HoYoPlay (launcher Genshin)
+  Xem trước
+[103/110] VALORANT (Asia Pacific)
+  Xem trước
+[104/110] RPG MAKER VX Ace RTP
+  Xem trước
+[105/110] Genshin Impact
+  Xem trước
+[106/110] Application Compatibility Enhancements
+  Xem trước
+[107/110] Cross Device Experience Host
+  Xem trước
+[108/110] Dolby Digital Plus Decoder OEM
+  Xem trước
+[109/110] Microsoft Store
+  Xem trước
+[110/110] Windows Web Experience Pack
+  Xem trước
+Báo cáo: D:\Wd\Setup\Logs\Setup-PC_20261214_195242\apps_20261214_195251_954-c5b13e\report.html
+
+==============================================================================
+  HEVC playback
+==============================================================================
+[19:54:02] STEP  HEVC playback
+
+==============================================================================
+  Developer components (audit only)
+==============================================================================
+[19:54:06] STEP  Developer components (audit only)
+
+==============================================================================
+  EVKey
+==============================================================================
+[19:54:07] STEP  EVKey
+[19:54:09] SKIP  EVKey auto-start is already registered; skipping the install and update check.
+[19:54:11] SKIP  EVKey files are already unblocked.
+[19:54:13] SKIP  EVKey auto-update is already disabled or setting.tree was not found.
+
+==============================================================================
+  Revo license
+==============================================================================
+[19:54:13] STEP  Revo license
+License file: D:\Wd\Setup\Licenses\Revo\revouninstallerpro5.lic
+Destination: C:\ProgramData\VS Revo Group\Revo Uninstaller Pro\revouninstallerpro5.lic
+
+==============================================================================
+  Power configuration
+==============================================================================
+[19:54:14] STEP  Power configuration
+[19:54:14] SKIP  Power plan left unchanged (-PowerPlan Keep).
+[19:54:14] INFO  DRYRUN powercfg /hibernate on
+[19:54:14] INFO  DRYRUN power button = hibernate; lid close = do nothing (AC and battery)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowSleepOption = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowHibernateOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowShutDownOption = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowRestartOption = 1 (DWord)
+[19:54:14] OK    Power menu: Sleep hidden; Hibernate, Shut Down and Restart kept.
+[19:54:14] SKIP  Fast Startup left unchanged (-FastStartup Keep).
+[19:54:14] INFO  Known-folder move is handled by the verified Setup step.
+
+==============================================================================
+  Performance and network tweaks
+==============================================================================
+[19:54:14] STEP  Performance and network tweaks
+[19:54:14] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers :: HwSchMode = 2 (DWord)
+[19:54:14] OK    Hardware-accelerated GPU scheduling enabled (requires reboot).
+[19:54:14] INFO  DRYRUN registry HKCU:\System\GameConfigStore :: GameDVR_Enabled = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR :: AppCaptureEnabled = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR :: AllowGameDVR = 0 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\PolicyManager\default\ApplicationManagement\AllowGameDVR :: value = 0 (DWord)
+[19:54:14] OK    Background game recording disabled.
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: SystemResponsiveness = 10 (DWord)
+[19:54:14] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: NetworkThrottlingIndex = 4294967295 (DWord)
+[19:54:14] OK    Multimedia scheduler reserved CPU lowered; network throttling disabled.
+[19:54:14] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem :: LongPathsEnabled = 1 (DWord)
+[19:54:14] OK    Long paths enabled.
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AllowAutoGameMode = 1 (DWord)
+[19:54:14] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AutoGameModeEnabled = 1 (DWord)
+[19:54:14] OK    Game Mode enabled.
+[19:54:14] INFO  Skipped unsafe/placebo tweaks: Defender changes, service removal, Nagle disable, timer resolution hacks.
+
+==============================================================================
+  Classic right-click menu
+==============================================================================
+[19:54:14] STEP  Classic right-click menu
+[19:54:14] SKIP  Classic context menu is already enabled.
+
+==============================================================================
+  Virtualization and Valorant
+==============================================================================
+[19:54:14] STEP  Virtualization and Valorant
+PS>TerminatingError(Get-WindowsOptionalFeature): "The requested operation requires elevation.
+"
+[19:54:14] WARN  Feature VirtualMachinePlatform: could not read state (The requested operation requires elevation.
+)
+PS>TerminatingError(Get-WindowsOptionalFeature): "The requested operation requires elevation.
+"
+[19:54:14] WARN  Feature Microsoft-Hyper-V-All: could not read state (The requested operation requires elevation.
+)
+PS>TerminatingError(Get-WindowsOptionalFeature): "The requested operation requires elevation.
+"
+[19:54:14] WARN  Feature Microsoft-Windows-Subsystem-Linux: could not read state (The requested operation requires elevation.
+)
+PS>TerminatingError(Get-WindowsOptionalFeature): "The requested operation requires elevation.
+"
+[19:54:14] WARN  Feature Containers-DisposableClientVM: could not read state (The requested operation requires elevation.
+)
+PS>TerminatingError(Get-WindowsOptionalFeature): "The requested operation requires elevation.
+"
+[19:54:14] WARN  Feature HypervisorPlatform: could not read state (The requested operation requires elevation.
+)
+[19:54:14] INFO  Vanguard services detected: vgc, vgk
+[19:54:14] WARN  If Valorant reports VAN9005/VAN9100 or refuses to start, use -ValorantSafe.
+
+==============================================================================
+  Default applications
+==============================================================================
+[19:54:14] STEP  Default applications
+[19:54:14] INFO  Current UserChoice values:
+[19:54:14] INFO    .7z    -> 7-Zip.7z
+[19:54:14] INFO    .rar   -> 7-Zip.rar
+[19:54:14] INFO    .zip   -> 7-Zip.zip
+[19:54:15] INFO    .docx  -> Word Document
+[19:54:15] INFO    .xlsx  -> ASC.Sheet.12
+[19:54:15] INFO    .pptx  -> ASC.Show.12
+[19:54:15] INFO    .pdf   -> PDF Document
+[19:54:15] INFO    .html  -> ChromeHTML
+[19:54:15] INFO  7-Zip executable: C:\Program Files\7-Zip\7zFM.exe
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z = '7z Archive'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.7z += 7-Zip.7z
+[19:54:15] SKIP  .7z keeps UserChoice 7-Zip.7z; 7-Zip is offered in Open With.
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar = 'RAR Archive'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.rar += 7-Zip.rar
+[19:54:15] SKIP  .rar keeps UserChoice 7-Zip.rar; 7-Zip is offered in Open With.
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip = 'ZIP Archive'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.zip += 7-Zip.zip
+[19:54:15] SKIP  .zip keeps UserChoice 7-Zip.zip; 7-Zip is offered in Open With.
+[19:54:15] INFO  GenOffice executable: C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12 = 'Excel Worksheet'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12 = 'PowerPoint Presentation'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document = 'PDF Document'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document = 'Word Document'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[19:54:15] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.docx += Word Document
+[19:54:15] OK    .docx already uses Word Document; its command was repaired.
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.pdf += PDF Document
+[19:54:15] OK    .pdf already uses PDF Document; its command was repaired.
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.xlsx += ASC.Sheet.12
+[19:54:15] OK    .xlsx already uses ASC.Sheet.12; its command was repaired.
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.pptx += ASC.Show.12
+[19:54:15] OK    .pptx already uses ASC.Show.12; its command was repaired.
+[19:54:15] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.html += ChromeHTML
+[19:54:15] WARN  http protocol ProgId is 'MSEdgeHTM', not ChromeHTML.
+[19:54:15] WARN  https protocol ProgId is 'MSEdgeHTM', not ChromeHTML.
+
+==============================================================================
+  SetUserFTA attempt
+==============================================================================
+[19:54:15] STEP  SetUserFTA attempt
+[19:54:17] WARN  UserChoiceLatest/AppDefaultHashRotation is active on 149 extensions.
+[19:54:17] WARN  SetUserFTA Personal 1.8.3 cannot set defaults while this hash rotation is active; it was not executed.
+[19:54:17] OK    OpenWithProgids entries were added so the desired apps appear in "Open with" even when UserChoice is locked.
+
+==============================================================================
+  Games
+==============================================================================
+[19:54:17] STEP  Games
+[19:54:17] OK    VALORANT / Riot Client detected: D:\Wd\05-Games\Riot Games\Riot Client\RiotClientServices.exe (144.0.3.5424)
+[19:54:17] OK    VALORANT executable detected: D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe
+[19:54:17] SKIP  VALORANT desktop shortcut already exists.
+[19:54:17] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe = GpuPreference=2; (String)
+[19:54:17] OK    High-performance GPU preference set for D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe
+[19:54:17] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Riot Games\VALORANT\live\ShooterGame\Binaries\Win64\VALORANT-Win64-Shipping.exe = GpuPreference=2; (String)
+[19:54:17] OK    High-performance GPU preference set for D:\Wd\05-Games\Riot Games\VALORANT\live\ShooterGame\Binaries\Win64\VALORANT-Win64-Shipping.exe
+[19:54:17] OK    HoYoPlay detected: D:\Wd\05-Games\HoYoPlay\launcher.exe (1.20.1.392)
+[19:54:17] SKIP  HoYoPlay desktop shortcut already exists.
+[19:54:17] OK    Genshin Impact detected: D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe (2017.4.30.0)
+[19:54:17] INFO  DRYRUN shortcut D:\Wd\PC\Desktop\Genshin Impact.lnk -> D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe
+[19:54:17] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe = GpuPreference=2; (String)
+[19:54:17] OK    High-performance GPU preference set for D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe
+
+==============================================================================
+  Local account (account.txt)
+==============================================================================
+[19:54:17] STEP  Local account (account.txt)
+[19:54:17] SKIP  Bước tài khoản bỏ qua: Không có account.txt.
+
+==============================================================================
+  Setup results
+==============================================================================
+[19:54:18] STEP  Setup results
+  AlreadyRedirected        2
+  Exists                   9
+  Planned                  131
+  Skipped                  1
+  D:\Wd\Setup\Logs\Setup-PC_20261214_195242\wd_20261214_195250_771\report.html
+  D:\Wd\Setup\Logs\Setup-PC_20261214_195242\system_20261214_195251_676-397a74\report.html
+  D:\Wd\Setup\Logs\Setup-PC_20261214_195242\apps_20261214_195251_954-c5b13e\report.html
+
+==============================================================================
+  Summary
+==============================================================================
+[19:54:18] STEP  Summary
+[19:54:18] INFO  Elapsed: 00:01:31
+[19:54:18] INFO  Log file: D:\Wd\Setup\Logs\Setup-PC_20261214_195242_10504.log
+[19:54:18] INFO  Backup folder: D:\Wd\Setup\Backup\20261214_195242
+[19:54:18] OK    No blocking issues were recorded.
+
+Manual actions:
+  - Package files differ from Setup-SHA256.json (2): changed: Setup-PC.ps1; changed: setup-settings.json
+  - HEVC playback is not installed. The free OEM package is delisted. Either put a legal HEVC .appx in payload and run with -AllowSideload, or buy HEVC Video Extensions (9NMZLZ57R3T7) from the Store with -IncludePaidStore.
+  - Visual Studio was not detected. Nothing was installed because only existing components were requested.
+  - Windows Kits was not detected. Install the Windows SDK only if you need it.
+  - Virtualization left unchanged. If Vanguard blocks Valorant, run with -ValorantSafe. If you need WSL2/Docker, run with -EnableWSL (may conflict with Vanguard).
+  - ZIP files still open with Windows CompressedFolder because .zip is protected by UserChoice. To use 7-Zip: right-click a .zip > Open with > Choose another app > 7-Zip > Always.
+  - GenOffice now handles .xlsx/.pptx through repaired ASC.* ProgIds. Verify that GenOffice opens both formats correctly; revert with the registry backups if it does not.
+  - Set Chrome as the default browser in Settings > Apps > Default apps (protocol http).
+  - Set Chrome as the default browser in Settings > Apps > Default apps (protocol https).
+  - SetUserFTA Personal 1.8.3 is blocked by AppDefaultHashRotation/UserChoiceLatest on this Windows build. Registry fallbacks and Open With entries were applied instead. Verify defaults in Settings > Apps > Default apps; a licensed SetUserFTA 2.x or manual selection is required for locked extensions.
+  - Windows may still show "How do you want to open this file?" for extensions protected by UserChoice. Choose the app once and tick "Always".
+
+Useful switches:
+  -Mode Plan       audit only (same as -DryRun)
+  -Offline         use bundled installers; fail if online-only apps are selected
+  -AllowPartialOffline  with -Offline, skip online-only apps explicitly
+  -SystemOnly      run only the Setup Windows tuning step
+  -ValorantSafe    disable Hyper-V/VMP/WSL/Sandbox (Valorant priority)
+  -EnableWSL       enable WSL2/VMP (may conflict with Vanguard)
+  -PowerPlan High  activate High performance after Setup Balanced
+[19:54:18] INFO  Tom tat loi (dan cho AI): D:\Wd\Setup\Logs\Ket-qua_20261214_195242.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261214195418
+**********************

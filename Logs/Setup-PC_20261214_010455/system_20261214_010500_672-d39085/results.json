@@ -1,0 +1,42 @@
+[
+    {
+        "Name":  "Hibernate",
+        "Status":  "Planned",
+        "Detail":  "Bật Hibernate đầy đủ; giữ nguyên Fast Startup"
+    },
+    {
+        "Name":  "Power",
+        "Status":  "Planned",
+        "Detail":  "Balanced; màn hình 30 phút, Sleep tắt (không bao giờ), CPU 5–100% trên điện và pin"
+    },
+    {
+        "Name":  "PowerMenu",
+        "Status":  "Planned",
+        "Detail":  "Hiện Hibernate; ẩn mục Sleep/Lock; nút nguồn dùng Hibernate; gập màn hình không làm gì (điện và pin)"
+    },
+    {
+        "Name":  "TimeFormat",
+        "Status":  "Planned",
+        "Detail":  "Đồng hồ 24 giờ cho tài khoản đang dùng"
+    },
+    {
+        "Name":  "Hotspot",
+        "Status":  "Planned",
+        "Detail":  "BFE, Windows Connection Manager, ICS và Mobile Hotspot theo mã gốc"
+    },
+    {
+        "Name":  "Network",
+        "Status":  "Planned",
+        "Detail":  "TCP autotuning normal, RSS; Wi-Fi điện năng, driver, TCP và DNS CloudflareGoogle"
+    },
+    {
+        "Name":  "TimeSync",
+        "Status":  "Planned",
+        "Detail":  "Múi giờ Việt Nam UTC+7; Windows Time và NTP Cloudflare/Windows"
+    },
+    {
+        "Name":  "DataAcl",
+        "Status":  "Planned",
+        "Detail":  "Cấp Modify cho tài khoản hiện tại ở gốc ổ dữ liệu NTFS/ReFS, bỏ ổ Windows; không chạy /T"
+    }
+]

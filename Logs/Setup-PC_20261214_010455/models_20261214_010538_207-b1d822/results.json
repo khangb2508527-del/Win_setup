@@ -1,0 +1,17 @@
+[
+    {
+        "Name":  "Root",
+        "Status":  "Planned",
+        "Detail":  "Tạo D:\\Wd\\06-gguf"
+    },
+    {
+        "Name":  "Bionic",
+        "Status":  "NotApplicable",
+        "Detail":  "Chưa có settings.json của Bionic; mở ứng dụng lần đầu rồi chạy lại."
+    },
+    {
+        "Name":  "Models junction",
+        "Status":  "Planned",
+        "Detail":  "C:\\Users\\KhongKhang\\.lmstudio\\models -\u003e D:\\Wd\\06-gguf"
+    }
+]

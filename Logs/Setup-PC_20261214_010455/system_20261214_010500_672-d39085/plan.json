@@ -1,0 +1,34 @@
+[
+    {
+        "Key":  "Hibernate",
+        "Description":  "Bật Hibernate đầy đủ; giữ nguyên Fast Startup"
+    },
+    {
+        "Key":  "Power",
+        "Description":  "Balanced; màn hình 30 phút, Sleep tắt (không bao giờ), CPU 5–100% trên điện và pin"
+    },
+    {
+        "Key":  "PowerMenu",
+        "Description":  "Hiện Hibernate; ẩn mục Sleep/Lock; nút nguồn dùng Hibernate; gập màn hình không làm gì (điện và pin)"
+    },
+    {
+        "Key":  "TimeFormat",
+        "Description":  "Đồng hồ 24 giờ cho tài khoản đang dùng"
+    },
+    {
+        "Key":  "Hotspot",
+        "Description":  "BFE, Windows Connection Manager, ICS và Mobile Hotspot theo mã gốc"
+    },
+    {
+        "Key":  "Network",
+        "Description":  "TCP autotuning normal, RSS; Wi-Fi điện năng, driver, TCP và DNS CloudflareGoogle"
+    },
+    {
+        "Key":  "TimeSync",
+        "Description":  "Múi giờ Việt Nam UTC+7; Windows Time và NTP Cloudflare/Windows"
+    },
+    {
+        "Key":  "DataAcl",
+        "Description":  "Cấp Modify cho tài khoản hiện tại ở gốc ổ dữ liệu NTFS/ReFS, bỏ ổ Windows; không chạy /T"
+    }
+]

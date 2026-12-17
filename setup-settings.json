@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "edition": "SETUP",
+  "updatedOn": "2026-12-14",
+  "fastStartup": "Keep",
+  "enableHibernate": true,
+  "dnsPreset": "CloudflareGoogle",
+  "dnsAllPhysicalAdapters": true,
+  "rtcUtc": true,
+  "dataDriveAcl": true,
+  "enableLocation": false,
+  "wdRoot": "D:\\Wd",
+  "restorePoint": true,
+  "upgradeApps": true,
+  "account": { "enabled": true },
+  "install": { "maxParallel": 5, "retryOnce": true },
+  "games": { "riotJunctionToWd": true },
+  "evkey": { "autoUpdate": true },
+  "moveFolders": { "deleteOriginalsAfterVerify": true },
+  "xmlOverrides": {
+    "waitPostRestart": true,
+    "removeGuardLeftovers": true,
+    "powerBalanced": true,
+    "sysMainDisabled": true,
+    "locationSoftOff": true,
+    "hotspotAlways": true,
+    "revertRegistryTweaks": true,
+    "revertBcdeditCpuTweaks": true,
+    "enableVirtualization": true
+  }
+}

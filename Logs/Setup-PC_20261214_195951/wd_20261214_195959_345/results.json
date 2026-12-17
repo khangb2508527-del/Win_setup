@@ -1,0 +1,52 @@
+[
+    {
+        "Name":  "D:\\Wd",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\01-Study",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\02-Software",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\03-Projects",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\04-Media",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\05-Games",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\06-gguf",
+        "Status":  "Planned",
+        "Detail":  "Create folder"
+    },
+    {
+        "Name":  "D:\\Wd\\PC",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\PC\\Desktop",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    },
+    {
+        "Name":  "D:\\Wd\\PC\\Downloads",
+        "Status":  "Exists",
+        "Detail":  "Already present"
+    }
+]

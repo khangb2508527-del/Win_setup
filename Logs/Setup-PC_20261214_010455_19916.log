@@ -1,0 +1,172 @@
+﻿[01:04:55] STEP  Setup-PC - Windows 11 configuration
+[01:04:55] INFO  Version: 2026.12.13-fix2
+[01:04:55] INFO  Computer: DESKTOP-S8745VC
+[01:04:55] INFO  User: KhongKhang
+[01:04:55] INFO  Admin: True  Mode: Plan  Online: True  Legacy: False  PowerShell: 5.1.26100.10248
+[01:04:55] INFO  AppMode: Install  Profile: Current  Keys: <profile>
+[01:04:55] INFO  Log: D:\Wd\Setup\Logs\Setup-PC_20261214_010455_19916.log
+[01:04:55] INFO  Backup: D:\Wd\Setup\Backup\20261214_010455
+[01:04:55] INFO  Setup data: D:\Wd\Setup
+[01:04:55] INFO  WD root: D:\Wd
+[01:04:56] OK    Package check: 30 files match Setup-SHA256.json.
+[01:04:56] OK    winget: C:\Users\KhongKhang\AppData\Local\Microsoft\WindowsApps\winget.exe
+[01:04:56] INFO  Payload folder not present: D:\Wd\Setup\payload
+[01:04:56] STEP  Portable app folders
+[01:04:56] INFO  No portable app folder is present yet.
+[01:04:56] STEP  Backup
+[01:04:56] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[01:04:56] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Roaming\GHelper
+[01:04:56] INFO  G-Helper config: C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[01:05:00] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[01:05:00] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\EVKey
+[01:05:00] INFO  EVKey newest setting.tree: C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[01:05:00] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\settings.json
+[01:05:00] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\second-screen-rule.json
+[01:05:00] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\remote-config.json
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.7z
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.rar
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.zip
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.7z
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.rar
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.zip
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Sheet.12
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Show.12
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\Word Document
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\PDF Document
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.docx
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.xlsx
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.pptx
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.pdf
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Classes\.html
+[01:05:00] INFO  DRYRUN export registry HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+[01:05:00] INFO  DRYRUN: backup would be written to the folder above.
+[01:05:26] STEP  HEVC playback
+[01:05:29] STEP  Developer components (audit only)
+[01:05:29] STEP  EVKey
+[01:05:32] SKIP  EVKey auto-start is already registered; skipping the install and update check.
+[01:05:35] SKIP  EVKey files are already unblocked.
+[01:05:38] SKIP  EVKey auto-update is already disabled or setting.tree was not found.
+[01:05:38] STEP  Revo license
+[01:05:38] STEP  Bionic / LM Studio models
+[01:05:38] STEP  Power configuration
+[01:05:38] SKIP  Power plan left unchanged (-PowerPlan Keep).
+[01:05:38] INFO  DRYRUN powercfg /hibernate on
+[01:05:38] INFO  DRYRUN power button = hibernate; lid close = do nothing (AC and battery)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowSleepOption = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowHibernateOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowShutDownOption = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowRestartOption = 1 (DWord)
+[01:05:38] OK    Power menu: Sleep hidden; Hibernate, Shut Down and Restart kept.
+[01:05:38] SKIP  Fast Startup left unchanged (-FastStartup Keep).
+[01:05:38] INFO  Known-folder move is handled by the verified Setup step.
+[01:05:38] STEP  Performance and network tweaks
+[01:05:38] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers :: HwSchMode = 2 (DWord)
+[01:05:38] OK    Hardware-accelerated GPU scheduling enabled (requires reboot).
+[01:05:38] INFO  DRYRUN registry HKCU:\System\GameConfigStore :: GameDVR_Enabled = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR :: AppCaptureEnabled = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR :: AllowGameDVR = 0 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\PolicyManager\default\ApplicationManagement\AllowGameDVR :: value = 0 (DWord)
+[01:05:38] OK    Background game recording disabled.
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: SystemResponsiveness = 10 (DWord)
+[01:05:38] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: NetworkThrottlingIndex = 4294967295 (DWord)
+[01:05:38] OK    Multimedia scheduler reserved CPU lowered; network throttling disabled.
+[01:05:38] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem :: LongPathsEnabled = 1 (DWord)
+[01:05:38] OK    Long paths enabled.
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AllowAutoGameMode = 1 (DWord)
+[01:05:38] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AutoGameModeEnabled = 1 (DWord)
+[01:05:38] OK    Game Mode enabled.
+[01:05:38] INFO  Skipped unsafe/placebo tweaks: Defender changes, service removal, Nagle disable, timer resolution hacks.
+[01:05:38] STEP  Classic right-click menu
+[01:05:38] SKIP  Classic context menu is already enabled.
+[01:05:38] STEP  Virtualization and Valorant
+[01:05:39] INFO  Feature VirtualMachinePlatform: Enabled
+[01:05:40] INFO  Feature Microsoft-Hyper-V-All: Disabled
+[01:05:40] INFO  Feature Microsoft-Windows-Subsystem-Linux: Enabled
+[01:05:41] INFO  Feature Containers-DisposableClientVM: Enabled
+[01:05:42] INFO  Feature HypervisorPlatform: Disabled
+[01:05:42] INFO  Vanguard services detected: vgc, vgk
+[01:05:42] WARN  If Valorant reports VAN9005/VAN9100 or refuses to start, use -ValorantSafe.
+[01:05:42] STEP  Default applications
+[01:05:42] INFO  Current UserChoice values:
+[01:05:42] INFO    .7z    -> 7-Zip.7z
+[01:05:42] INFO    .rar   -> 7-Zip.rar
+[01:05:42] INFO    .zip   -> 7-Zip.zip
+[01:05:42] INFO    .docx  -> Word Document
+[01:05:42] INFO    .xlsx  -> ASC.Sheet.12
+[01:05:42] INFO    .pptx  -> ASC.Show.12
+[01:05:42] INFO    .pdf   -> PDF Document
+[01:05:42] INFO    .html  -> ChromeHTML
+[01:05:42] INFO  7-Zip executable: C:\Program Files\7-Zip\7zFM.exe
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z = '7z Archive'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.7z\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.7z += 7-Zip.7z
+[01:05:42] SKIP  .7z keeps UserChoice 7-Zip.7z; 7-Zip is offered in Open With.
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar = 'RAR Archive'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.rar\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.rar += 7-Zip.rar
+[01:05:42] SKIP  .rar keeps UserChoice 7-Zip.rar; 7-Zip is offered in Open With.
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip = 'ZIP Archive'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip\DefaultIcon = 'C:\Program Files\7-Zip\7zFM.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\7-Zip.zip\shell\open\command = '"C:\Program Files\7-Zip\7zFM.exe" "%1"'
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.zip += 7-Zip.zip
+[01:05:42] SKIP  .zip keeps UserChoice 7-Zip.zip; 7-Zip is offered in Open With.
+[01:05:42] INFO  GenOffice executable: C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12 = 'Excel Worksheet'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Sheet.12\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12 = 'PowerPoint Presentation'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\ASC.Show.12\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document = 'PDF Document'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\PDF Document\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document = 'Word Document'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document\DefaultIcon = 'C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe,0'
+[01:05:42] INFO  DRYRUN default value HKCU:\Software\Classes\Word Document\shell\open\command = '"C:\Users\KhongKhang\AppData\Local\Programs\GenOffice\GenOffice.exe" "%1"'
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.docx += Word Document
+[01:05:42] OK    .docx already uses Word Document; its command was repaired.
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.pdf += PDF Document
+[01:05:42] OK    .pdf already uses PDF Document; its command was repaired.
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.xlsx += ASC.Sheet.12
+[01:05:42] OK    .xlsx already uses ASC.Sheet.12; its command was repaired.
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.pptx += ASC.Show.12
+[01:05:42] OK    .pptx already uses ASC.Show.12; its command was repaired.
+[01:05:42] INFO  DRYRUN OpenWithProgids HKCU:\Software\Classes\.html += ChromeHTML
+[01:05:42] WARN  http protocol ProgId is 'MSEdgeHTM', not ChromeHTML.
+[01:05:42] WARN  https protocol ProgId is 'MSEdgeHTM', not ChromeHTML.
+[01:05:42] STEP  SetUserFTA attempt
+[01:05:42] WARN  UserChoiceLatest/AppDefaultHashRotation is active on 149 extensions.
+[01:05:42] WARN  SetUserFTA Personal 1.8.3 cannot set defaults while this hash rotation is active; it was not executed.
+[01:05:42] OK    OpenWithProgids entries were added so the desired apps appear in "Open with" even when UserChoice is locked.
+[01:05:42] STEP  Games
+[01:05:42] OK    VALORANT / Riot Client detected: D:\Wd\05-Games\Riot Games\Riot Client\RiotClientServices.exe (144.0.3.5424)
+[01:05:42] OK    VALORANT executable detected: D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe
+[01:05:42] SKIP  VALORANT desktop shortcut already exists.
+[01:05:42] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe = GpuPreference=2; (String)
+[01:05:42] OK    High-performance GPU preference set for D:\Wd\05-Games\Riot Games\VALORANT\live\VALORANT.exe
+[01:05:42] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Riot Games\VALORANT\live\ShooterGame\Binaries\Win64\VALORANT-Win64-Shipping.exe = GpuPreference=2; (String)
+[01:05:42] OK    High-performance GPU preference set for D:\Wd\05-Games\Riot Games\VALORANT\live\ShooterGame\Binaries\Win64\VALORANT-Win64-Shipping.exe
+[01:05:42] OK    HoYoPlay detected: D:\Wd\05-Games\HoYoPlay\launcher.exe (1.20.1.392)
+[01:05:42] SKIP  HoYoPlay desktop shortcut already exists.
+[01:05:42] OK    Genshin Impact detected: D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe (2017.4.30.0)
+[01:05:42] INFO  DRYRUN shortcut D:\Wd\PC\Desktop\Genshin Impact.lnk -> D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe 
+[01:05:42] INFO  DRYRUN registry HKCU:\Software\Microsoft\DirectX\UserGpuPreferences :: D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe = GpuPreference=2; (String)
+[01:05:42] OK    High-performance GPU preference set for D:\Wd\05-Games\Genshin Impact game\GenshinImpact.exe
+[01:05:42] STEP  Setup results
+[01:05:42] STEP  Summary
+[01:05:42] INFO  Elapsed: 00:00:46
+[01:05:42] INFO  Log file: D:\Wd\Setup\Logs\Setup-PC_20261214_010455_19916.log
+[01:05:42] INFO  Backup folder: D:\Wd\Setup\Backup\20261214_010455
+[01:05:42] OK    No blocking issues were recorded.
+[01:05:42] INFO  Tom tat loi (dan cho AI): D:\Wd\Setup\Logs\Ket-qua_20261214_010455.txt

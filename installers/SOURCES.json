@@ -1,0 +1,180 @@
+[
+    {
+        "key":  "ATKHub",
+        "name":  "ATK HUB",
+        "officialUrl":  "https://www.atk.store/",
+        "entryPoint":  "installers/ATKHub/ATK-HUB-3.2.30.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "ATKHub",
+                          "File":  "installers/ATKHub/ATK-HUB-3.2.30.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=\"Shenzhen Yiyi Zhita Technology Co., Ltd.\", OU=Research and Development Center, O=\"Shenzhen Yiyi Zhita Technology Co., Ltd.\", L=Shenzhen, S=Guangdong, C=CN, OID.1.3.6.1.4.1.311.60.2.1.1=Shenzhen, OID.1.3.6.1.4.1.311.60.2.1.2=Guangdong, OID.1.3.6.1.4.1.311.60.2.1.3=CN, SERIALNUMBER=91440300MACPWP0F7B, OID.2.5.4.15=Private Organization",
+                          "Product":  "ATK HUB"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/ATKHub/ATK-HUB-3.2.30.exe",
+                          "sha256":  "4a7e9068511d8b44a7c68b525d03c9da33555e97937b02977f3a2dba115c163f",
+                          "signer":  "CN=\"Shenzhen\\ Yiyi\\ Zhita\\ Technology\\ Co\\.,\\ Ltd\\.\",\\ OU=Research\\ and\\ Development\\ Center,\\ O=\"Shenzhen\\ Yiyi\\ Zhita\\ Technology\\ Co\\.,\\ Ltd\\.\",\\ L=Shenzhen,\\ S=Guangdong,\\ C=CN,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=Shenzhen,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=Guangdong,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=CN,\\ SERIALNUMBER=91440300MACPWP0F7B,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                      }
+                  ]
+    },
+    {
+        "key":  "EqualizerAPO",
+        "name":  "Equalizer APO",
+        "officialUrl":  "https://sourceforge.net/projects/equalizerapo/",
+        "entryPoint":  "installers/EqualizerAPO/EqualizerAPO-1.4.2-x64.exe",
+        "provenance":  "Downloaded through the normal official SourceForge 1.4.2 download page and session. Unsigned; pinned SHA256.",
+        "signature":  {
+                          "Key":  "EqualizerAPO",
+                          "File":  "installers/EqualizerAPO/EqualizerAPO-1.4.2-x64.exe",
+                          "Status":  "NotSigned",
+                          "Signer":  "",
+                          "Product":  null
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/EqualizerAPO/EqualizerAPO-1.4.2-x64.exe",
+                          "sha256":  "7403be7427bbe1936a40dded082829b6e217fc4f5990fee5cba501f0ae055afa"
+                      }
+                  ]
+    },
+    {
+        "key":  "Peace",
+        "name":  "Peace (Equalizer APO)",
+        "officialUrl":  "https://sourceforge.net/projects/peace-equalizer-apo-extension/",
+        "entryPoint":  "installers/Peace/PeaceSetup.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "Peace",
+                          "File":  "installers/Peace/PeaceSetup.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=Petrus Verbeek, O=Petrus Verbeek, L=Alblasserdam, C=NL",
+                          "Product":  "Peace"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/Peace/PeaceSetup.exe",
+                          "sha256":  "d007a5efcbe361efbe5ec88eea8eff6191d0188e8c7111354cbb063fbac26f2c",
+                          "signer":  "CN=Petrus\\ Verbeek,\\ O=Petrus\\ Verbeek,\\ L=Alblasserdam,\\ C=NL"
+                      }
+                  ]
+    },
+    {
+        "key":  "FiiO",
+        "name":  "FiiO USB DAC Driver 6.16",
+        "officialUrl":  "https://www.fiio.com/",
+        "entryPoint":  "installers/FiiO/FiiO-USB-DAC-6.16.0.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "FiiO",
+                          "File":  "installers/FiiO/FiiO-USB-DAC-6.16.0.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=Thesycon Software Solutions GmbH \u0026 Co. KG, O=Thesycon Software Solutions GmbH \u0026 Co. KG, STREET=Werner-von-Siemens-Str. 2, L=Ilmenau, S=Thüringen, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Jena, OID.1.3.6.1.4.1.311.60.2.1.2=Thueringen, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRA 501412, OID.2.5.4.15=Private Organization",
+                          "Product":  "FiiO"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/FiiO/FiiO-USB-DAC-6.16.0.exe",
+                          "sha256":  "3f663dd38a0f9398da2c8332f3f01e5a0588d2a426531c0a0ec0fdfc68e55395",
+                          "signer":  "CN=Thesycon\\ Software\\ Solutions\\ GmbH\\ \u0026\\ Co\\.\\ KG,\\ O=Thesycon\\ Software\\ Solutions\\ GmbH\\ \u0026\\ Co\\.\\ KG,\\ STREET=Werner-von-Siemens-Str\\.\\ 2,\\ L=Ilmenau,\\ S=Thüringen,\\ C=DE,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=Jena,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=Thueringen,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=DE,\\ SERIALNUMBER=HRA\\ 501412,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                      }
+                  ]
+    },
+    {
+        "key":  "IoTDriver",
+        "name":  "iot_driver (thiết bị ngoại vi)",
+        "officialUrl":  "",
+        "entryPoint":  "installers/IoTDriver/iot_v215.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "IoTDriver",
+                          "File":  "installers/IoTDriver/iot_v215.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=深圳市容圆科技有限公司, O=深圳市容圆科技有限公司, L=深圳市, S=广东省, C=CN, SERIALNUMBER=91440300MA5FNF428F, OID.1.3.6.1.4.1.311.60.2.1.1=深圳市, OID.1.3.6.1.4.1.311.60.2.1.2=广东省, OID.1.3.6.1.4.1.311.60.2.1.3=CN, OID.2.5.4.15=Private Organization",
+                          "Product":  "iot_driver                                                  "
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/IoTDriver/iot_v215.exe",
+                          "sha256":  "ca8145385f781f6f27e4b890c1283783616517a494d97a23376b818b2a652477",
+                          "signer":  "CN=深圳市容圆科技有限公司,\\ O=深圳市容圆科技有限公司,\\ L=深圳市,\\ S=广东省,\\ C=CN,\\ SERIALNUMBER=91440300MA5FNF428F,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=深圳市,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=广东省,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=CN,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                      }
+                  ]
+    },
+    {
+        "key":  "ASUSControl",
+        "name":  "ASUS System Control Interface 3.1.64",
+        "officialUrl":  "https://www.asus.com/support/",
+        "entryPoint":  "installers/ASUSControl/ASUS-System-Control-Interface-3.1.64.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "ASUSControl",
+                          "File":  "installers/ASUSControl/ASUS-System-Control-Interface-3.1.64.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=ASUSTeK COMPUTER INC., O=ASUSTeK COMPUTER INC., L=Beitou District, S=Taipei City, C=TW, SERIALNUMBER=23638777, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=TW",
+                          "Product":  "ASUS System Control Interface v3"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/ASUSControl/ASUS-System-Control-Interface-3.1.64.exe",
+                          "sha256":  "e87da601daa933e622a1bdf8e162928fe99c2a75f08125e4a5d161a5fd64a3fc",
+                          "signer":  "CN=ASUSTeK\\ COMPUTER\\ INC\\.,\\ O=ASUSTeK\\ COMPUTER\\ INC\\.,\\ L=Beitou\\ District,\\ S=Taipei\\ City,\\ C=TW,\\ SERIALNUMBER=23638777,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=TW"
+                      }
+                  ]
+    },
+    {
+        "key":  "SensorOverlay",
+        "name":  "SensorOverlay (portable)",
+        "officialUrl":  "",
+        "entryPoint":  "installers/SensorOverlay/SensorOverlay.exe",
+        "provenance":  "Original owner-saved installer/portable files, copied without running; SHA256 inventory retained. Official release sources recorded where available.",
+        "signature":  {
+                          "Key":  "SensorOverlay",
+                          "File":  "installers/SensorOverlay/SensorOverlay.exe",
+                          "Status":  "NotSigned",
+                          "Signer":  "",
+                          "Product":  "SensorOverlay"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/SensorOverlay/sensor_config.json",
+                          "sha256":  "6bc4af3e6f201abea8e5ebd73f2cc2e2931ef5318a883b5edd3462137ae70ff7"
+                      },
+                      {
+                          "path":  "installers/SensorOverlay/sensor_history.csv",
+                          "sha256":  "5294ba8c07b189cce4d5681dae3183aa9f1b1eb1e694aac33f18dcd28ff7dab4"
+                      },
+                      {
+                          "path":  "installers/SensorOverlay/SensorOverlay.exe",
+                          "sha256":  "11662cfc18568bd022a343cccf6e615de30e8d26a0b328f088a01d269201ceee"
+                      },
+                      {
+                          "path":  "installers/SensorOverlay/SensorOverlay.pdb",
+                          "sha256":  "dccc79f369893361af02c0a8fed05679bc86774f90eb2f67eea1b6455b0efb6e"
+                      }
+                  ]
+    },
+    {
+        "key":  "HoYoPlay",
+        "name":  "HoYoPlay (launcher Genshin)",
+        "officialUrl":  "https://hoyoplay.hoyoverse.com/",
+        "entryPoint":  "installers/HoYoPlay/HoYoPlay-1.16.1.364.exe",
+        "provenance":  "Original saved Genshin/HoYoPlay installer; ProductName HoYoPlay; valid COGNOSPHERE PTE. LTD. signature. Launcher still downloads game data online.",
+        "signature":  {
+                          "Key":  "HoYoPlay",
+                          "File":  "installers/HoYoPlay/HoYoPlay-1.16.1.364.exe",
+                          "Status":  "Valid",
+                          "Signer":  "CN=COGNOSPHERE PTE. LTD., O=COGNOSPHERE PTE. LTD., L=Singapore, C=SG",
+                          "Product":  "HoYoPlay"
+                      },
+        "files":  [
+                      {
+                          "path":  "installers/HoYoPlay/HoYoPlay-1.16.1.364.exe",
+                          "sha256":  "358872def101dbc6590cfe0a1f1924cc1fb8d7b1e5af6beb1b70b34a29479ebd",
+                          "signer":  "CN=COGNOSPHERE\\ PTE\\.\\ LTD\\.,\\ O=COGNOSPHERE\\ PTE\\.\\ LTD\\.,\\ L=Singapore,\\ C=SG"
+                      }
+                  ]
+    }
+]

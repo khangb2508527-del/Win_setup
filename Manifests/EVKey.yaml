@@ -1,0 +1,35 @@
+PackageIdentifier: lamquangminh.EVKey
+PackageVersion: 6.1.3
+PackageLocale: en-US
+Publisher: lamquangminh
+PackageName: EVKey
+License: Proprietary
+ShortDescription: Vietnamese Keyboard.
+PackageUrl: https://github.com/lamquangminh/EVKey
+ManifestType: singleton
+ManifestVersion: 1.6.0
+Installers:
+- Architecture: x64
+  InstallerType: zip
+  InstallerUrl: https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip
+  InstallerSha256: 98B4259868911D268FBE215678D38755D92372A475BA3F07B2C3026565712422
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: x64\EVKey64.exe
+    PortableCommandAlias: EVKey64
+- Architecture: x86
+  InstallerType: zip
+  InstallerUrl: https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip
+  InstallerSha256: 98B4259868911D268FBE215678D38755D92372A475BA3F07B2C3026565712422
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: x86\EVKey32.exe
+    PortableCommandAlias: EVKey32
+- Architecture: arm64
+  InstallerType: zip
+  InstallerUrl: https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip
+  InstallerSha256: 98B4259868911D268FBE215678D38755D92372A475BA3F07B2C3026565712422
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: arm64\EVKeyArm64.exe
+    PortableCommandAlias: EVKeyArm64

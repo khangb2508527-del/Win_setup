@@ -1,0 +1,2733 @@
+{
+    "schemaVersion": 1,
+    "capturedOn": "2026-12-14",
+    "skipSteamGames": true,
+    "requestedDefaults": [
+        "Tonec.InternetDownloadManager",
+        "OBSProject.OBSStudio",
+        "Google.AndroidStudio",
+        "ElementLabs.LMStudio",
+        "hermes"
+    ],
+    "description": "Setup-PC: online-first. Apps with a winget/msstore package use the command source; apps with a stable versioned HTTPS package use a SHA256-pinned URL; bundled installers remain only for apps with no reliable online package. Games available on Steam excluded by user request. Current includes recorded apps, owned portable apps and explicit requested defaults; Windows/OEM components and non-Steam launcher downloads are reported separately. Legacy apps.json is archived for reference.",
+    "apps": [
+        {
+            "key": "Google.Antigravity",
+            "name": "Antigravity",
+            "group": "AI",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://antigravity.google/",
+            "detect": {
+                "arp": [
+                    "^Antigravity(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "Google.Antigravity",
+                "publisher": "Google",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Desktop product; signing in and downloading models are separate steps.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.AppInstaller",
+            "name": "Microsoft.AppInstaller",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.DesktopAppInstaller"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.AppInstaller",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 5,
+            "lane": "parallel"
+        },
+        {
+            "key": "ElementLabs.Bionic",
+            "name": "Bionic",
+            "group": "AI",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://lmstudio.ai/",
+            "detect": {
+                "arp": [
+                    "^Bionic(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "ElementLabs.Bionic",
+                "publisher": "LM Studio",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Desktop product; signing in and downloading models are separate steps.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Brave.Brave",
+            "name": "Brave.Brave",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Brave$"
+                ]
+            },
+            "online": {
+                "id": "Brave.Brave",
+                "publisher": "Brave",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "CrystalDewWorld.CrystalDiskInfo",
+            "name": "CrystalDewWorld.CrystalDiskInfo",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^CrystalDiskInfo(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "CrystalDewWorld.CrystalDiskInfo",
+                "publisher": "CrystalDewWorld",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Git.Git",
+            "name": "Git.Git",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Git(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "Git.Git",
+                "publisher": "Git",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Google.Chrome",
+            "name": "Google Chrome",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Google Chrome$"
+                ]
+            },
+            "online": {
+                "id": "Google.Chrome",
+                "publisher": "Google",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "REALiX.HWiNFO",
+            "name": "REALiX.HWiNFO",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^HWiNFO"
+                ]
+            },
+            "online": {
+                "id": "REALiX.HWiNFO",
+                "publisher": "REALiX",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Tonec.InternetDownloadManager",
+            "name": "Internet Download Manager (IDM)",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.internetdownloadmanager.com/",
+            "detect": {
+                "arp": [
+                    "^Internet Download Manager(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "Tonec.InternetDownloadManager",
+                "publisher": "Tonec",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng WinGet; giấy phép IDM và tiện ích trình duyệt được thiết lập riêng.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Apple.iTunes",
+            "name": "Apple.iTunes",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^iTunes$"
+                ]
+            },
+            "online": {
+                "id": "Apple.iTunes",
+                "publisher": "Apple",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "LocalSend.LocalSend",
+            "name": "LocalSend",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^LocalSend(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "LocalSend.LocalSend",
+                "publisher": "LocalSend",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.DotNet.Native.Runtime",
+            "name": "Microsoft.DotNet.Native.Runtime",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.NET.Native.Runtime.2.2"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.DotNet.Native.Runtime",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.DotNet.SDK.8",
+            "name": "Microsoft.DotNet.SDK.8",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft \\.NET SDK 8\\."
+                ]
+            },
+            "online": {
+                "id": "Microsoft.DotNet.SDK.8",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2005.x86",
+            "name": "Microsoft.VCRedist.2005.x86",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2005 Redistributable$"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2005.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2008.x64",
+            "name": "Microsoft.VCRedist.2008.x64",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2008.*\\(x64\\)|^Microsoft Visual C\\+\\+ 2008.*- x64"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2008.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2008.x86",
+            "name": "Microsoft.VCRedist.2008.x86",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2008.*\\(x86\\)|^Microsoft Visual C\\+\\+ 2008.*- x86"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2008.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2010.x64",
+            "name": "Microsoft.VCRedist.2010.x64",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2010.*\\(x64\\)|^Microsoft Visual C\\+\\+ 2010.*- x64"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2010.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2010.x86",
+            "name": "Microsoft.VCRedist.2010.x86",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2010.*\\(x86\\)|^Microsoft Visual C\\+\\+ 2010.*- x86"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2010.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2012.x64",
+            "name": "Microsoft.VCRedist.2012.x64",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2012.*\\(x64\\)|^Microsoft Visual C\\+\\+ 2012.*- x64"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2012.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2012.x86",
+            "name": "Microsoft.VCRedist.2012.x86",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2012.*\\(x86\\)|^Microsoft Visual C\\+\\+ 2012.*- x86"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2012.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2013.x64",
+            "name": "Microsoft.VCRedist.2013.x64",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2013.*\\(x64\\)|^Microsoft Visual C\\+\\+ 2013.*- x64"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2013.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2013.x86",
+            "name": "Microsoft.VCRedist.2013.x86",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2013.*\\(x86\\)|^Microsoft Visual C\\+\\+ 2013.*- x86"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2013.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCLibs.Desktop.14",
+            "name": "Microsoft.VCLibs.Desktop.14",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.VCLibs.140.00.UWPDesktop"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCLibs.Desktop.14",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCLibs.14",
+            "name": "Microsoft.VCLibs.14",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.VCLibs.140.00"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCLibs.14",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2015+.x64",
+            "name": "Microsoft.VCRedist.2015+.x64",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ (?:v14|2015.*|2017.*|2019.*|2022.*).*\\(x64\\)"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2015+.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VCRedist.2015+.x86",
+            "name": "Microsoft.VCRedist.2015+.x86",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ (?:v14|2015.*|2017.*|2019.*|2022.*).*\\(x86\\)"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2015+.x86",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 30,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.VisualStudioCode",
+            "name": "Visual Studio Code",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual Studio Code"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VisualStudioCode",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.DotNet.DesktopRuntime.8",
+            "name": "Microsoft.DotNet.DesktopRuntime.8",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Windows Desktop Runtime - 8\\."
+                ]
+            },
+            "online": {
+                "id": "Microsoft.DotNet.DesktopRuntime.8",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 20,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.DotNet.DesktopRuntime.10",
+            "name": "Microsoft.DotNet.DesktopRuntime.10",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Windows Desktop Runtime -? ?10\\."
+                ]
+            },
+            "online": {
+                "id": "Microsoft.DotNet.DesktopRuntime.10",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 20,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.UI.Xaml.2.8",
+            "name": "Microsoft.UI.Xaml.2.8",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.UI.Xaml.2.8"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.UI.Xaml.2.8",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "MiniTool.PartitionWizard.Free",
+            "name": "MiniTool.PartitionWizard.Free",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^MiniTool Partition Wizard Free"
+                ]
+            },
+            "online": {
+                "id": "MiniTool.PartitionWizard.Free",
+                "publisher": "MiniTool",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Nvidia.PhysX",
+            "name": "Nvidia.PhysX",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^NVIDIA PhysX System Software"
+                ]
+            },
+            "online": {
+                "id": "Nvidia.PhysX",
+                "publisher": "Nvidia",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Python.Python.3.14",
+            "name": "Python.Python.3.14",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Python 3\\.14\\.\\d+ \\(64-bit\\)$"
+                ]
+            },
+            "online": {
+                "id": "Python.Python.3.14",
+                "publisher": "Python",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "RevoUninstaller.RevoUninstallerPro",
+            "name": "RevoUninstaller.RevoUninstallerPro",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Revo Uninstaller Pro"
+                ]
+            },
+            "online": {
+                "id": "RevoUninstaller.RevoUninstallerPro",
+                "publisher": "RevoUninstaller",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Guru3D.RTSS",
+            "name": "Guru3D.RTSS",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^RivaTuner Statistics Server"
+                ]
+            },
+            "online": {
+                "id": "Guru3D.RTSS",
+                "publisher": "Guru3D",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Telegram.TelegramDesktop",
+            "name": "Telegram.TelegramDesktop",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {},
+            "online": {
+                "id": "Telegram.TelegramDesktop",
+                "publisher": "Telegram",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.VisualStudio.2022.BuildTools",
+            "name": "Microsoft.VisualStudio.2022.BuildTools",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Visual Studio Build Tools 2022$"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VisualStudio.2022.BuildTools",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "VideoLAN.VLC",
+            "name": "VLC media player",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^VLC media player"
+                ]
+            },
+            "online": {
+                "id": "VideoLAN.VLC",
+                "publisher": "VideoLAN",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.WindowsADK",
+            "name": "Microsoft.WindowsADK",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Windows Assessment and Deployment Kit"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WindowsADK",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.WindowsSDK.10.0.26100",
+            "name": "Microsoft.WindowsSDK.10.0.26100",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Windows Software Development Kit - Windows 10\\.0\\.26100"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WindowsSDK.10.0.26100",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.WindowsTerminal",
+            "name": "Microsoft.WindowsTerminal",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsTerminal"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WindowsTerminal",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.WindowsAppRuntime.1.8",
+            "name": "Microsoft.WindowsAppRuntime.1.8",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsAppRuntime.1.8"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WindowsAppRuntime.1.8",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.WindowsAppRuntime.2",
+            "name": "Microsoft.WindowsAppRuntime.2",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsAppRuntime.2.6"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WindowsAppRuntime.2",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "VNGCorp.Zalo",
+            "name": "Zalo",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://zalo.me/pc",
+            "detect": {
+                "arp": [
+                    "^Zalo(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "VNGCorp.Zalo",
+                "publisher": "VNGCorp",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Do not force x64. WinGet selects a compatible installer; use the official page if its manifest URL fails.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "MakotoArai.Zenith",
+            "name": "Zenith (Makoto Arai — benchmark)",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/MakotoArai-CN/zenith",
+            "detect": {
+                "arp": [
+                    "^Zenith$"
+                ]
+            },
+            "online": {
+                "id": "MakotoArai.Zenith",
+                "publisher": "MakotoArai",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đúng công cụ benchmark Makoto Arai hiện đang cài; không phải ứng dụng AI cùng tên.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Zoom.Zoom",
+            "name": "Zoom.Zoom",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Zoom Workplace"
+                ]
+            },
+            "online": {
+                "id": "Zoom.Zoom",
+                "publisher": "Zoom",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "EpicGames.EpicGamesLauncher",
+            "name": "EpicGames.EpicGamesLauncher",
+            "group": "Games",
+            "enabled": false,
+            "current": false,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {},
+            "online": {
+                "id": "EpicGames.EpicGamesLauncher",
+                "publisher": "EpicGames",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "7zip.7zip",
+            "name": "7-Zip",
+            "group": "Core",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^7-Zip "
+                ]
+            },
+            "online": {
+                "id": "7zip.7zip",
+                "publisher": "7zip",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Guru3D.Afterburner",
+            "name": "Guru3D.MSIAfterburner",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^MSI Afterburner"
+                ]
+            },
+            "online": {
+                "id": "Guru3D.Afterburner",
+                "publisher": "Guru3D",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã xác minh ID mới bằng WinGet. Nhóm Gaming không nằm trong hồ sơ cài lại mặc định.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "OBSProject.OBSStudio",
+            "name": "OBS Studio",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://obsproject.com/",
+            "detect": {
+                "arp": [
+                    "^OBS Studio(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "OBSProject.OBSStudio",
+                "publisher": "OBSProject",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng WinGet; được bật trong danh sách cài mặc định theo yêu cầu.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Cisco.CiscoWebexMeetings",
+            "name": "Cisco.CiscoWebexMeetings",
+            "group": "Optional",
+            "enabled": false,
+            "current": false,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {},
+            "online": {
+                "id": "Cisco.CiscoWebexMeetings",
+                "publisher": "Cisco",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "ONLYOFFICE.DesktopEditors",
+            "name": "ONLYOFFICE.DesktopEditors",
+            "group": "Optional",
+            "enabled": false,
+            "current": false,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {},
+            "online": {
+                "id": "ONLYOFFICE.DesktopEditors",
+                "publisher": "ONLYOFFICE",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID inherited from original scripts; availability is checked on the target PC.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Google.AndroidStudio",
+            "name": "Android Studio",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://developer.android.com/studio",
+            "detect": {
+                "arp": [
+                    "^Android Studio(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "Google.AndroidStudio",
+                "publisher": "Google",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài Android Studio bằng WinGet; Android SDK, bộ giả lập và gói dự án được tải khi thiết lập lần đầu.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Ollama.Ollama",
+            "name": "Ollama",
+            "group": "AI",
+            "enabled": false,
+            "current": false,
+            "officialUrl": "https://ollama.com/download/windows",
+            "detect": {},
+            "online": {
+                "id": "Ollama.Ollama",
+                "publisher": "Ollama",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Desktop product; signing in and downloading models are separate steps.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "ElementLabs.LMStudio",
+            "name": "LM Studio",
+            "group": "AI",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://lmstudio.ai/",
+            "detect": {
+                "arp": [
+                    "^LM Studio(?: |$)"
+                ]
+            },
+            "online": {
+                "id": "ElementLabs.LMStudio",
+                "publisher": "LM Studio",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng WinGet; mô hình AI được chọn và tải riêng trong LM Studio.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "9PLM9XGG6VKS",
+            "name": "ChatGPT",
+            "group": "AI",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9PLM9XGG6VKS",
+            "detect": {
+                "appx": [
+                    "OpenAI.Codex"
+                ]
+            },
+            "online": {
+                "id": "9PLM9XGG6VKS",
+                "publisher": "OpenAI",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID Store khớp bản ChatGPT đang có trên máy, được WinGet export nhận diện. Codex CLI là chương trình riêng.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9PMMSR1CGPWG",
+            "name": "HEIF Image Extensions",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9PMMSR1CGPWG",
+            "detect": {
+                "appx": [
+                    "Microsoft.HEIFImageExtension"
+                ]
+            },
+            "online": {
+                "id": "9PMMSR1CGPWG",
+                "publisher": "Microsoft",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Verify listing and publisher in Check report. Store availability, license, and region can affect installation.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9WZDNCRFJ3PT",
+            "name": "Windows Media Player",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9WZDNCRFJ3PT",
+            "detect": {
+                "appx": [
+                    "Microsoft.ZuneMusic"
+                ]
+            },
+            "online": {
+                "id": "9WZDNCRFJ3PT",
+                "publisher": "Microsoft",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Verify listing and publisher in Check report. Store availability, license, and region can affect installation.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "hermes",
+            "name": "Hermes Desktop (Nous Research)",
+            "group": "AI",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://hermes-agent.nousresearch.com/desktop",
+            "detect": {
+                "arp": [
+                    "^Hermes(?: Desktop)?(?: |$)"
+                ],
+                "publisher": "(?i)Nous Research",
+                "files": [
+                    "%LOCALAPPDATA%\\hermes\\hermes-agent\\apps\\desktop\\release\\win-unpacked\\Hermes.exe"
+                ]
+            },
+            "online": {
+                "id": "9PMXK8CZC7KR",
+                "publisher": "Nous Research Inc.",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng Microsoft Store từ liên kết chính thức của Nous Research; không dùng bộ cài local. Nhận diện cả bản bootstrapper không có mục gỡ cài trong Registry.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "Microsoft.WSL",
+            "name": "Windows Subsystem for Linux",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://aka.ms/wsl",
+            "detect": {
+                "appx": [
+                    "MicrosoftCorporationII.WindowsSubsystemForLinux"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.WSL",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài nền WSL bằng WinGet; bản phân phối Linux và khởi động lại là bước riêng.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Valve.Steam",
+            "name": "Steam",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://store.steampowered.com/about/",
+            "detect": {
+                "arp": [
+                    "^Steam$"
+                ]
+            },
+            "online": {
+                "id": "Valve.Steam",
+                "publisher": "Valve",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã nhận diện trên máy này qua MachineInventory (v2.10.91.91). Chỉ cài online; không dùng bộ cài local. Cài launcher không tải thư viện game.",
+            "order": 600,
+            "lane": "parallel"
+        },
+        {
+            "key": "DucFabulous.UltraViewer",
+            "name": "UltraViewer",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.ultraviewer.net/",
+            "detect": {
+                "arp": [
+                    "^UltraViewer"
+                ]
+            },
+            "online": {
+                "id": "DucFabulous.UltraViewer",
+                "publisher": "Duc Fabulous Co.",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Discovered on this machine via MachineInventory (v6.6.133). Remote desktop support tool, Vietnamese publisher.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Rustlang.Rustup",
+            "name": "Rustup (Rust toolchain installer)",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://rustup.rs/",
+            "detect": {
+                "arp": [
+                    "^Rustup:"
+                ]
+            },
+            "online": {
+                "id": "Rustlang.Rustup",
+                "publisher": "The Rust Programming Language",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Discovered on this machine via MachineInventory (v1.29.1). Installs and manages Rust compiler toolchains. Does not install a specific toolchain by itself.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "LLVM.LLVM",
+            "name": "LLVM",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://llvm.org/",
+            "detect": {
+                "arp": [
+                    "^LLVM$"
+                ]
+            },
+            "online": {
+                "id": "LLVM.LLVM",
+                "publisher": "LLVM",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Discovered on this machine via MachineInventory (v23.1.3). Compiler infrastructure; typically needed alongside Rust or C/C++ projects.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "MartinStorsjo.LLVM-MinGW.UCRT",
+            "name": "LLVM MinGW (UCRT runtime)",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/mstorsjo/llvm-mingw",
+            "detect": {
+                "arp": [
+                    "^LLVM MinGW \\(UCRT runtime\\)"
+                ]
+            },
+            "online": {
+                "id": "MartinStorsjo.LLVM-MinGW.UCRT",
+                "publisher": "Martin Storsjo",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Discovered on this machine via MachineInventory (v23.1.1-20260908). LLVM-based MinGW-w64 toolchain targeting UCRT; paired with LLVM.LLVM.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Gyan.FFmpeg.Shared",
+            "name": "FFmpeg Shared",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.gyan.dev/ffmpeg/builds/",
+            "detect": {
+                "arp": [
+                    "^FFmpeg \\(Shared\\)$"
+                ]
+            },
+            "online": {
+                "id": "Gyan.FFmpeg.Shared",
+                "publisher": "Gyan",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Khớp biến thể đang cài. Các bản BtbN/Defisym ghi trong kiểm kê nhưng không tự cài chồng nhiều bản FFmpeg.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "OpenJS.NodeJS",
+            "name": "Node.js (Current)",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://nodejs.org/",
+            "detect": {
+                "arp": [
+                    "^Node\\.js$"
+                ]
+            },
+            "online": {
+                "id": "OpenJS.NodeJS",
+                "publisher": "Node.js Foundation",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Khớp nhánh đang cài; không đồng thời bật NodeJS.LTS.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Discord.Discord",
+            "name": "Discord",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://discord.com/",
+            "detect": {
+                "arp": [
+                    "^Discord$"
+                ]
+            },
+            "online": {
+                "id": "Discord.Discord",
+                "publisher": "Discord Inc.",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Ứng dụng hiện có trong registry; đã xác minh ID và nguồn.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Oven-sh.Bun",
+            "name": "Bun",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://bun.sh/",
+            "detect": {
+                "arp": [
+                    "^Bun$"
+                ]
+            },
+            "online": {
+                "id": "Oven-sh.Bun",
+                "publisher": "Oven-sh",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Ứng dụng hiện có trong registry; không chạy script tải qua Invoke-Expression.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Logitech.MIXLINE",
+            "name": "MIXLINE",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.logitechg.com/",
+            "detect": {
+                "arp": [
+                    "^MIXLINE$"
+                ]
+            },
+            "online": {
+                "id": "Logitech.MIXLINE",
+                "publisher": "Logitch",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "ID phân biệt chữ hoa MIXLINE; đã xác minh manifest trên máy.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "seerge.g-helper",
+            "name": "G-Helper (ASUS)",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/seerge/g-helper",
+            "detect": {
+                "arp": [
+                    "^g-helper$"
+                ],
+                "publisher": "seerge",
+                "files": [
+                    "%LOCALAPPDATA%\\Programs\\Setup Apps\\GHelper\\GHelper.exe"
+                ]
+            },
+            "online": {
+                "id": "seerge.g-helper",
+                "publisher": "seerge",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng WinGet trên mẫu ASUS FX507ZC4 đã xác minh; không dùng bộ cài local.",
+            "order": 100,
+            "modelRegex": "(?i)FX507ZC4",
+            "lane": "parallel"
+        },
+        {
+            "key": "namazso.PawnIO",
+            "name": "PawnIO",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/namazso/PawnIO",
+            "detect": {
+                "arp": [
+                    "^PawnIO$"
+                ]
+            },
+            "online": {
+                "id": "namazso.PawnIO",
+                "publisher": "namazso",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Driver hệ thống; chọn riêng sau khi kiểm tra nhu cầu ứng dụng. Không nằm trong hồ sơ mặc định.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "OpenAI.Codex",
+            "name": "Codex CLI",
+            "group": "Dev",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/openai/codex",
+            "detect": {},
+            "online": {
+                "id": "OpenAI.Codex",
+                "publisher": "OpenAI, Inc.",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đây là CLI, không dùng để thay thế ứng dụng Codex Desktop hiện tại. Không tự thêm vào hồ sơ máy nếu chỉ có Desktop.",
+            "order": 100,
+            "lane": "parallel"
+        },
+        {
+            "key": "Rufus.Rufus",
+            "name": "Rufus",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "files": [
+                    "%LOCALAPPDATA%\\Programs\\Setup Apps\\Rufus\\rufus-4.14p.exe"
+                ]
+            },
+            "online": {
+                "id": "Rufus.Rufus",
+                "publisher": "pbatard",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026. Chỉ cài online; không còn bộ cài local.",
+            "order": 70,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.VCRedist.2005.x64",
+            "name": "Visual C++ 2005 (x64)",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Microsoft Visual C\\+\\+ 2005 Redistributable \\(x64\\)"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.VCRedist.2005.x64",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026.",
+            "order": 70,
+            "lane": "serial"
+        },
+        {
+            "key": "Apple.AppleMobileDeviceSupport",
+            "name": "Apple Mobile Device Support",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^Apple Mobile Device Support$"
+                ]
+            },
+            "online": {
+                "id": "Apple.AppleMobileDeviceSupport",
+                "publisher": "Apple",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026.",
+            "order": 70,
+            "lane": "parallel"
+        },
+        {
+            "key": "BtbN.FFmpeg.GPL.Shared.7.1",
+            "name": "FFmpeg (GPL shared 7.1)",
+            "group": "Optional",
+            "enabled": false,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^FFmpeg \\(GPL shared variant, 7\\.1"
+                ]
+            },
+            "online": {
+                "id": "BtbN.FFmpeg.GPL.Shared.7.1",
+                "publisher": "BtbN",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026.",
+            "order": 70,
+            "lane": "parallel"
+        },
+        {
+            "key": "BtbN.FFmpeg.LGPL.Shared.7.1",
+            "name": "FFmpeg (LGPL shared 7.1, x64)",
+            "group": "Optional",
+            "enabled": false,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^FFmpeg \\(LGPL shared variant, 7\\.1"
+                ]
+            },
+            "online": {
+                "id": "BtbN.FFmpeg.LGPL.Shared.7.1",
+                "publisher": "BtbN",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026.",
+            "order": 70,
+            "lane": "parallel"
+        },
+        {
+            "key": "Defisym.FFmpeg.LGPL.Shared.7.1",
+            "name": "FFmpeg (LGPL shared 7.1, Win32)",
+            "group": "Optional",
+            "enabled": false,
+            "current": true,
+            "officialUrl": "https://github.com/microsoft/winget-pkgs",
+            "detect": {
+                "arp": [
+                    "^FFmpeg \\(Win32, LGPL shared variant, 7\\.1"
+                ]
+            },
+            "online": {
+                "id": "Defisym.FFmpeg.LGPL.Shared.7.1",
+                "publisher": "Defisym",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Đã kiểm tra ID chính xác bằng WinGet ngày 03/11/2026.",
+            "order": 70,
+            "lane": "parallel"
+        },
+        {
+            "key": "RiotGames.Valorant.AP",
+            "name": "VALORANT (Asia Pacific)",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://playvalorant.com/",
+            "detect": {
+                "arp": [
+                    "^VALORANT$"
+                ]
+            },
+            "online": {
+                "id": "RiotGames.Valorant.AP",
+                "publisher": "Riot Games",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "gameBootstrap",
+            "note": "WinGet dùng vùng AP; Riot Client/Vanguard đi kèm. Chỉ cài online; không dùng bộ cài local. Cần đăng nhập, tải dữ liệu game và có thể khởi động lại.",
+            "order": 620,
+            "lane": "parallel"
+        },
+        {
+            "key": "9P2B8MCSVPLN",
+            "name": "Realtek Audio Control",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9P2B8MCSVPLN",
+            "detect": {
+                "appx": [
+                    "RealtekSemiconductorCorp.RealtekAudioControl"
+                ]
+            },
+            "online": {
+                "id": "9P2B8MCSVPLN",
+                "publisher": "Realtek Semiconductor Corp",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9N7R5S6B0ZZH",
+            "name": "MyASUS",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9N7R5S6B0ZZH",
+            "detect": {
+                "appx": [
+                    "B9ECED6F.ASUSPCAssistant"
+                ]
+            },
+            "online": {
+                "id": "9N7R5S6B0ZZH",
+                "publisher": "ASUSTeK COMPUTER INC.",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9NP83LWLPZ9K",
+            "name": "Apple Devices",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9NP83LWLPZ9K",
+            "detect": {
+                "appx": [
+                    "AppleInc.AppleDevices"
+                ]
+            },
+            "online": {
+                "id": "9NP83LWLPZ9K",
+                "publisher": "Apple Inc.",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9N0866FS04W8",
+            "name": "Dolby Access",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9N0866FS04W8",
+            "detect": {
+                "appx": [
+                    "DolbyLaboratories.DolbyAccess"
+                ]
+            },
+            "online": {
+                "id": "9N0866FS04W8",
+                "publisher": "Dolby Laboratories",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9P8K5G2MWW6Z",
+            "name": "Intel Graphics Software",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9P8K5G2MWW6Z",
+            "detect": {
+                "appx": [
+                    "AppUp.IntelArcSoftware"
+                ]
+            },
+            "online": {
+                "id": "9P8K5G2MWW6Z",
+                "publisher": "INTEL CORP",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9P6PMZTM93LR",
+            "name": "Microsoft Defender",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9P6PMZTM93LR",
+            "detect": {
+                "appx": [
+                    "Microsoft.6365217CE6EB4"
+                ]
+            },
+            "online": {
+                "id": "9P6PMZTM93LR",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9WZDNCRFJBH4",
+            "name": "Microsoft Photos",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9WZDNCRFJBH4",
+            "detect": {
+                "appx": [
+                    "Microsoft.Windows.Photos"
+                ]
+            },
+            "online": {
+                "id": "9WZDNCRFJBH4",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9MSMLRH6LZF3",
+            "name": "Windows Notepad",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9MSMLRH6LZF3",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsNotepad"
+                ]
+            },
+            "online": {
+                "id": "9MSMLRH6LZF3",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9WZDNCRFHVN5",
+            "name": "Windows Calculator",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9WZDNCRFHVN5",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsCalculator"
+                ]
+            },
+            "online": {
+                "id": "9WZDNCRFHVN5",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9MZ95KL8MR0L",
+            "name": "Snipping Tool",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9MZ95KL8MR0L",
+            "detect": {
+                "appx": [
+                    "Microsoft.ScreenSketch"
+                ]
+            },
+            "online": {
+                "id": "9MZ95KL8MR0L",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9MVZQVXJBQ9V",
+            "name": "AV1 Video Extension",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9MVZQVXJBQ9V",
+            "detect": {
+                "appx": [
+                    "Microsoft.AV1VideoExtension"
+                ]
+            },
+            "online": {
+                "id": "9MVZQVXJBQ9V",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9N95Q1ZZPMH4",
+            "name": "MPEG-2 Video Extension",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9N95Q1ZZPMH4",
+            "detect": {
+                "appx": [
+                    "Microsoft.MPEG2VideoExtension"
+                ]
+            },
+            "online": {
+                "id": "9N95Q1ZZPMH4",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "9PB0TRCNRHFX",
+            "name": "AVC Encoder Video Extension",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://apps.microsoft.com/detail/9PB0TRCNRHFX",
+            "detect": {
+                "appx": [
+                    "Microsoft.AVCEncoderVideoExtension"
+                ]
+            },
+            "online": {
+                "id": "9PB0TRCNRHFX",
+                "publisher": "Microsoft Corporation",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài qua Microsoft Store bằng lệnh; cần mạng và có thể cần tài khoản hoặc driver phù hợp.",
+            "order": 100,
+            "lane": "serial"
+        },
+        {
+            "key": "3uTools",
+            "name": "3uTools",
+            "group": "Optional",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.3u.com/",
+            "detect": {
+                "arp": [
+                    "^3uTools$"
+                ]
+            },
+            "online": {
+                "source": "url",
+                "id": "3uTools",
+                "url": "https://dl.3u.com/update/v900/dl/3uTools_v9.13.013_Setup_x64.exe",
+                "sha256": "3602577D8BD1319698F4CC38CC3B27C2410DBB7B955BE23FBED039CB0405BD3F",
+                "fileName": "3uTools_v9.13.013_Setup_x64.exe",
+                "kind": "exe",
+                "arguments": [
+                    "/S"
+                ],
+                "elevate": true,
+                "signer": "Shenzhen Aidapu Network Technology"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Tải bản 9.13.013 từ máy chủ chính thức 3u.com, SHA256 và chữ ký đã kiểm tra; chạy /S rồi xác minh 3uTools.",
+            "order": 300,
+            "lane": "parallel"
+        },
+        {
+            "key": "ATKHub",
+            "name": "ATK HUB",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.atk.store/",
+            "detect": {
+                "arp": [
+                    "^ATK HUB"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/ATKHub/ATK-HUB-3.2.30.exe",
+                "files": [
+                    {
+                        "path": "installers/ATKHub/ATK-HUB-3.2.30.exe",
+                        "sha256": "4a7e9068511d8b44a7c68b525d03c9da33555e97937b02977f3a2dba115c163f",
+                        "signer": "CN=\"Shenzhen\\ Yiyi\\ Zhita\\ Technology\\ Co\\.,\\ Ltd\\.\",\\ OU=Research\\ and\\ Development\\ Center,\\ O=\"Shenzhen\\ Yiyi\\ Zhita\\ Technology\\ Co\\.,\\ Ltd\\.\",\\ L=Shenzhen,\\ S=Guangdong,\\ C=CN,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=Shenzhen,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=Guangdong,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=CN,\\ SERIALNUMBER=91440300MACPWP0F7B,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                    }
+                ],
+                "arguments": [],
+                "elevate": false
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài.",
+            "order": 300,
+            "lane": "serial"
+        },
+        {
+            "key": "EqualizerAPO",
+            "name": "Equalizer APO",
+            "group": "Audio",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://sourceforge.net/projects/equalizerapo/",
+            "detect": {
+                "arp": [
+                    "^Equalizer APO$"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/EqualizerAPO/EqualizerAPO-1.4.2-x64.exe",
+                "files": [
+                    {
+                        "path": "installers/EqualizerAPO/EqualizerAPO-1.4.2-x64.exe",
+                        "sha256": "7403be7427bbe1936a40dded082829b6e217fc4f5990fee5cba501f0ae055afa"
+                    }
+                ],
+                "arguments": [],
+                "elevate": true,
+                "provenance": "Downloaded through the normal official SourceForge 1.4.2 download page and session. Unsigned; pinned SHA256."
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài. Sau cài chọn thiết bị âm thanh trong Configurator và khởi động lại nếu yêu cầu.",
+            "order": 200,
+            "lane": "parallel"
+        },
+        {
+            "key": "Peace",
+            "name": "Peace (Equalizer APO)",
+            "group": "Audio",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://sourceforge.net/projects/peace-equalizer-apo-extension/",
+            "detect": {
+                "arp": [
+                    "^Peace$"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/Peace/PeaceSetup.exe",
+                "files": [
+                    {
+                        "path": "installers/Peace/PeaceSetup.exe",
+                        "sha256": "d007a5efcbe361efbe5ec88eea8eff6191d0188e8c7111354cbb063fbac26f2c",
+                        "signer": "CN=Petrus\\ Verbeek,\\ O=Petrus\\ Verbeek,\\ L=Alblasserdam,\\ C=NL"
+                    }
+                ],
+                "arguments": [],
+                "elevate": true
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài. Equalizer APO được cài trước Peace.",
+            "order": 210,
+            "requires": [
+                "EqualizerAPO"
+            ],
+            "lane": "parallel"
+        },
+        {
+            "key": "FiiO",
+            "name": "FiiO USB DAC Driver 6.16",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.fiio.com/",
+            "detect": {
+                "arp": [
+                    "^FiiO Portable High-Res Music Player series"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/FiiO/FiiO-USB-DAC-6.16.0.exe",
+                "files": [
+                    {
+                        "path": "installers/FiiO/FiiO-USB-DAC-6.16.0.exe",
+                        "sha256": "3f663dd38a0f9398da2c8332f3f01e5a0588d2a426531c0a0ec0fdfc68e55395",
+                        "signer": "CN=Thesycon\\ Software\\ Solutions\\ GmbH\\ &\\ Co\\.\\ KG,\\ O=Thesycon\\ Software\\ Solutions\\ GmbH\\ &\\ Co\\.\\ KG,\\ STREET=Werner-von-Siemens-Str\\.\\ 2,\\ L=Ilmenau,\\ S=Thüringen,\\ C=DE,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=Jena,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=Thueringen,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=DE,\\ SERIALNUMBER=HRA\\ 501412,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                    }
+                ],
+                "arguments": [],
+                "elevate": true
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài.",
+            "order": 300,
+            "lane": "serial"
+        },
+        {
+            "key": "IoTDriver",
+            "name": "iot_driver (thiết bị ngoại vi)",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "",
+            "detect": {
+                "arp": [
+                    "^iot_driver version"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/IoTDriver/iot_v215.exe",
+                "files": [
+                    {
+                        "path": "installers/IoTDriver/iot_v215.exe",
+                        "sha256": "ca8145385f781f6f27e4b890c1283783616517a494d97a23376b818b2a652477",
+                        "signer": "CN=深圳市容圆科技有限公司,\\ O=深圳市容圆科技有限公司,\\ L=深圳市,\\ S=广东省,\\ C=CN,\\ SERIALNUMBER=91440300MA5FNF428F,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.1=深圳市,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.2=广东省,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=CN,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization"
+                    }
+                ],
+                "arguments": [],
+                "elevate": true
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài.",
+            "order": 300,
+            "lane": "serial"
+        },
+        {
+            "key": "ASUSControl",
+            "name": "ASUS System Control Interface 3.1.64",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.asus.com/support/",
+            "detect": {
+                "drivers": [
+                    "ASUS System Control Interface"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/ASUSControl/ASUS-System-Control-Interface-3.1.64.exe",
+                "files": [
+                    {
+                        "path": "installers/ASUSControl/ASUS-System-Control-Interface-3.1.64.exe",
+                        "sha256": "e87da601daa933e622a1bdf8e162928fe99c2a75f08125e4a5d161a5fd64a3fc",
+                        "signer": "CN=ASUSTeK\\ COMPUTER\\ INC\\.,\\ O=ASUSTeK\\ COMPUTER\\ INC\\.,\\ L=Beitou\\ District,\\ S=Taipei\\ City,\\ C=TW,\\ SERIALNUMBER=23638777,\\ OID\\.2\\.5\\.4\\.15=Private\\ Organization,\\ OID\\.1\\.3\\.6\\.1\\.4\\.1\\.311\\.60\\.2\\.1\\.3=TW"
+                    }
+                ],
+                "arguments": [],
+                "elevate": true
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài.",
+            "order": 300,
+            "modelRegex": "(?i)FX507ZC4",
+            "lane": "serial"
+        },
+        {
+            "key": "NVIDIAApp",
+            "name": "NVIDIA App",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.nvidia.com/en-us/software/nvidia-app/",
+            "detect": {
+                "arp": [
+                    "^NVIDIA App "
+                ]
+            },
+            "online": {
+                "id": "XP8CLZL93F5Z4P",
+                "publisher": "NVIDIA Corp.",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng Microsoft Store; không dùng bộ cài local. Sau khi cài, mở NVIDIA App để hoàn tất các bước hãng yêu cầu.",
+            "order": 300,
+            "lane": "serial"
+        },
+        {
+            "key": "RPGVXAce",
+            "name": "RPG MAKER VX Ace RTP",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.rpgmakerweb.com/run-time-package",
+            "detect": {
+                "arp": [
+                    "^RPG MAKER VX Ace RTP$"
+                ]
+            },
+            "online": {
+                "source": "url",
+                "id": "RPGVXAce",
+                "url": "https://assets.rpgmakerweb.com/RPGVXAce_RTP.zip",
+                "sha256": "7E93D0EAD93A686218B7C671BF099EF42F09F536083BD0B2F0FA6423A39FC19B",
+                "fileName": "RPGVXAce_RTP.zip",
+                "kind": "zipInstaller",
+                "launch": "RTP100/Setup.exe",
+                "arguments": [],
+                "elevate": true
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Tải gói RTP chính thức từ rpgmakerweb.com, giải nén và chạy Setup.exe; SHA256 đã ghim.",
+            "order": 640,
+            "lane": "parallel"
+        },
+        {
+            "key": "GenOffice",
+            "name": "GenOffice (Genspark)",
+            "group": "Office",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.genspark.ai/",
+            "detect": {
+                "arp": [
+                    "^GenOffice(?: |$)"
+                ]
+            },
+            "online": {
+                "source": "url",
+                "id": "GenOffice",
+                "url": "https://github.com/genspark-ai/genoffice/releases/download/v0.13.886/GenOfficeSetup-v0.13.886-x64.exe",
+                "sha256": "331CC44FD22EE67ACA9D033180CFD53C1A961FBFD42A3AC201018CD27A29531A",
+                "fileName": "GenOfficeSetup-v0.13.886-x64.exe",
+                "kind": "exe",
+                "arguments": [
+                    "/S"
+                ],
+                "elevate": false,
+                "signer": "GENSPARK"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Tải bản phát hành GitHub v0.13.886 đã ghim SHA256; cài rồi xác minh GenOffice.",
+            "order": 300,
+            "lane": "parallel"
+        },
+        {
+            "key": "SensorOverlay",
+            "name": "SensorOverlay (portable)",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "",
+            "detect": {
+                "files": [
+                    "%LOCALAPPDATA%\\Programs\\Setup Apps\\SensorOverlay\\SensorOverlay.exe"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "portableTree",
+                "file": "installers/SensorOverlay/SensorOverlay.exe",
+                "payloadRoot": "installers/SensorOverlay",
+                "files": [
+                    {
+                        "path": "installers/SensorOverlay/sensor_config.json",
+                        "sha256": "6bc4af3e6f201abea8e5ebd73f2cc2e2931ef5318a883b5edd3462137ae70ff7"
+                    },
+                    {
+                        "path": "installers/SensorOverlay/SensorOverlay.exe",
+                        "sha256": "11662cfc18568bd022a343cccf6e615de30e8d26a0b328f088a01d269201ceee"
+                    }
+                ],
+                "arguments": [],
+                "elevate": false,
+                "destination": "%LOCALAPPDATA%\\Programs\\Setup Apps\\SensorOverlay",
+                "launch": "SensorOverlay.exe"
+            },
+            "kind": "app",
+            "note": "Chép bản portable của chủ máy vào Programs người dùng và tạo lối tắt Start; không ghi đè cấu hình có sẵn.",
+            "order": 300,
+            "lane": "parallel"
+        },
+        {
+            "key": "VirtualDisplay",
+            "name": "Virtual Display Driver",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://github.com/VirtualDrivers/Virtual-Display-Driver",
+            "detect": {
+                "arp": [
+                    "^Virtual Display Driver(?: |$)"
+                ],
+                "drivers": [
+                    "Virtual Display"
+                ]
+            },
+            "online": {
+                "id": "VirtualDrivers.Virtual-Display-Driver",
+                "publisher": "VirtualDrivers",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Cài bằng gói WinGet VirtualDrivers.Virtual-Display-Driver; không dùng bộ cài kèm.",
+            "order": 300,
+            "lane": "serial"
+        },
+        {
+            "key": "HoYoPlay",
+            "name": "HoYoPlay (launcher Genshin)",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://hoyoplay.hoyoverse.com/",
+            "detect": {
+                "arp": [
+                    "^HoYoPlay$"
+                ]
+            },
+            "online": null,
+            "fallback": {
+                "kind": "exe",
+                "file": "installers/HoYoPlay/HoYoPlay-1.16.1.364.exe",
+                "files": [
+                    {
+                        "path": "installers/HoYoPlay/HoYoPlay-1.16.1.364.exe",
+                        "sha256": "358872def101dbc6590cfe0a1f1924cc1fb8d7b1e5af6beb1b70b34a29479ebd",
+                        "signer": "CN=COGNOSPHERE\\ PTE\\.\\ LTD\\.,\\ O=COGNOSPHERE\\ PTE\\.\\ LTD\\.,\\ L=Singapore,\\ C=SG"
+                    }
+                ],
+                "arguments": [],
+                "elevate": false,
+                "provenance": "Original saved Genshin/HoYoPlay installer; ProductName HoYoPlay; valid COGNOSPHERE PTE. LTD. signature. Launcher still downloads game data online."
+            },
+            "kind": "app",
+            "note": "Bộ cài đã lưu kèm Setup. Khi cài, cửa sổ Next/Install sẽ mở nếu hãng không công bố chế độ tự động; chương trình chờ và xác minh sau cài.",
+            "order": 610,
+            "lane": "parallel"
+        },
+        {
+            "key": "Left4Dead2",
+            "name": "Left 4 Dead 2",
+            "group": "Games",
+            "enabled": false,
+            "current": false,
+            "officialUrl": "https://store.steampowered.com/app/550/",
+            "detect": {
+                "arp": [
+                    "^Left 4 Dead 2$"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "launcherGame",
+            "note": "Không cài theo yêu cầu của chủ máy: game đã có trên Steam. Bỏ qua cả trong hồ sơ All.",
+            "order": 900,
+            "launchUri": "steam://install/550",
+            "requires": [
+                "Valve.Steam"
+            ],
+            "lane": "parallel"
+        },
+        {
+            "key": "GenshinImpact",
+            "name": "Genshin Impact",
+            "group": "Games",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://genshin.hoyoverse.com/",
+            "detect": {
+                "arp": [
+                    "^Genshin Impact$"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "launcherGame",
+            "note": "Mở HoYoPlay đã cài để đăng nhập và tải Genshin. Mở launcher không được tính là cài xong game.",
+            "order": 910,
+            "launchUri": "https://hoyoplay.hoyoverse.com/",
+            "requires": [
+                "HoYoPlay"
+            ],
+            "launcher": {
+                "arp": "^HoYoPlay$",
+                "paths": [
+                    "%ProgramFiles%\\HoYoPlay",
+                    "%LOCALAPPDATA%\\HoYoPlay"
+                ],
+                "exe": "launcher.exe"
+            },
+            "lane": "parallel"
+        },
+        {
+            "key": "DolbyDecoderOEM",
+            "name": "Dolby Digital Plus Decoder OEM",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://support.microsoft.com/windows",
+            "detect": {
+                "appx": [
+                    "DolbyLaboratories.DolbyDigitalPlusDecoderOEM"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "windowsComponent",
+            "note": "Codec OEM theo máy/giấy phép; khôi phục từ MyASUS, driver âm thanh và Microsoft Store của đúng máy.",
+            "order": 1000,
+            "lane": "parallel"
+        },
+        {
+            "key": "WindowsWebExperience",
+            "name": "Windows Web Experience Pack",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://support.microsoft.com/windows",
+            "detect": {
+                "appx": [
+                    "MicrosoftWindows.Client.WebExperience"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "windowsComponent",
+            "note": "Thành phần Windows, khôi phục/cập nhật qua Windows Update và Microsoft Store.",
+            "order": 1000,
+            "lane": "parallel"
+        },
+        {
+            "key": "WindowsCrossDevice",
+            "name": "Cross Device Experience Host",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://support.microsoft.com/windows",
+            "detect": {
+                "appx": [
+                    "MicrosoftWindows.CrossDevice"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "windowsComponent",
+            "note": "Thành phần Windows, khôi phục/cập nhật qua Windows Update và Microsoft Store.",
+            "order": 1000,
+            "lane": "parallel"
+        },
+        {
+            "key": "WindowsCompatibility",
+            "name": "Application Compatibility Enhancements",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://support.microsoft.com/windows",
+            "detect": {
+                "appx": [
+                    "Microsoft.ApplicationCompatibilityEnhancements"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "windowsComponent",
+            "note": "Thành phần tương thích Windows, phục hồi qua Windows Update.",
+            "order": 1000,
+            "lane": "parallel"
+        },
+        {
+            "key": "WindowsStore",
+            "name": "Microsoft Store",
+            "group": "Windows",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://support.microsoft.com/windows",
+            "detect": {
+                "appx": [
+                    "Microsoft.WindowsStore"
+                ]
+            },
+            "online": null,
+            "fallback": null,
+            "kind": "windowsComponent",
+            "note": "Ứng dụng hệ thống Windows. Nếu bị gỡ, cần phục hồi Microsoft Store theo đúng bản Windows; không kèm gói tài khoản khác.",
+            "order": 1000,
+            "lane": "parallel"
+        },
+        {
+            "key": "Microsoft.EdgeWebView2Runtime",
+            "name": "Microsoft Edge WebView2 Runtime",
+            "group": "Runtime",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://developer.microsoft.com/en-us/microsoft-edge/webview2/",
+            "detect": {
+                "arp": [
+                    "^Microsoft Edge WebView2 Runtime"
+                ]
+            },
+            "online": {
+                "id": "Microsoft.EdgeWebView2Runtime",
+                "publisher": "Microsoft",
+                "source": "winget"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Required by many apps using WebView2; Edge itself is not installed.",
+            "order": 50,
+            "lane": "parallel"
+        },
+        {
+            "key": "ASUS.GlideX",
+            "name": "ASUS GlideX",
+            "group": "Hardware",
+            "enabled": true,
+            "current": true,
+            "officialUrl": "https://www.asus.com/supportonly/glidex/helpdesk_download/",
+            "detect": {
+                "arp": [
+                    "^ASUS GlideX"
+                ]
+            },
+            "online": {
+                "id": "9NJCHJ3W6ZQK",
+                "publisher": "ASUS",
+                "source": "msstore"
+            },
+            "fallback": null,
+            "kind": "app",
+            "note": "Replaces EternalMonitor for second screen functionality. Store ID needs verification.",
+            "order": 200,
+            "lane": "serial"
+        }
+    ]
+}

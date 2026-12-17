@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "Edition": "SETUP",
+  "GeneratedOn": "2026-12-14",
+  "DataRoot": "D:\\Wd\\Setup",
+  "EntryPoint": "D:\\Wd\\Setup\\Setup-PC.ps1",
+  "EntryPointSHA256": "B7383163CE48A8CD002095275DE7DC06C26C6C33B8BD48785DE92DE1BA3D83C1",
+  "FileCount": 30,
+  "Files": [
+    {
+      "File": "CHANGES.md",
+      "Bytes": 5475,
+      "SHA256": "B0285BBF52372C095D1D2DEE260B13E5DE4FAF3B38E9CE4E1CA15CB1C6C9EF36"
+    },
+    {
+      "File": "complete-apps.json",
+      "Bytes": 157509,
+      "SHA256": "70DB4F5201827D1AF35B647CDE83C38A37D99231EBD777CBDF141C3E5BD83B77"
+    },
+    {
+      "File": "Docs\\DANH_SACH_CAI_DAT.md",
+      "Bytes": 21848,
+      "SHA256": "FE8FDDE5555CB700701656AFC1610C9C4D930ABACFCFB4D3ABA09C964FA3B4FF"
+    },
+    {
+      "File": "Docs\\KIEM_TRA.md",
+      "Bytes": 5279,
+      "SHA256": "4E77233CAC2DDE08858D91B089DE82C92049A460430DF4E5FDD9E41049185297"
+    },
+    {
+      "File": "Docs\\PIPELINE.md",
+      "Bytes": 21806,
+      "SHA256": "46603DEC7B8AD10CC5668B43AB2BDCECE197B75375C4C7157117086B7A162059"
+    },
+    {
+      "File": "Docs\\README.md",
+      "Bytes": 8899,
+      "SHA256": "542172911E966A787055485AA3998270853BD366B68782F8D3BDEA28CEDD9B70"
+    },
+    {
+      "File": "Docs\\TINH_CHINH_WINDOWS.md",
+      "Bytes": 5330,
+      "SHA256": "0FC92AC8E6361BEBBC2B83C38E0D34AC9D89CC3F2C125073B5A7A55AB9E33955"
+    },
+    {
+      "File": "installers\\ASUSControl\\ASUS-System-Control-Interface-3.1.64.exe",
+      "Bytes": 14896560,
+      "SHA256": "E87DA601DAA933E622A1BDF8E162928FE99C2A75F08125E4A5D161A5FD64A3FC"
+    },
+    {
+      "File": "installers\\ATKHub\\ATK-HUB-3.2.30.exe",
+      "Bytes": 140928928,
+      "SHA256": "4A7E9068511D8B44A7C68B525D03C9DA33555E97937B02977F3A2DBA115C163F"
+    },
+    {
+      "File": "installers\\EqualizerAPO\\EqualizerAPO-1.4.2-x64.exe",
+      "Bytes": 11980366,
+      "SHA256": "7403BE7427BBE1936A40DDED082829B6E217FC4F5990FEE5CBA501F0AE055AFA"
+    },
+    {
+      "File": "installers\\FiiO\\FiiO-USB-DAC-6.16.0.exe",
+      "Bytes": 5241784,
+      "SHA256": "3F663DD38A0F9398DA2C8332F3F01E5A0588D2A426531C0A0EC0FDFC68E55395"
+    },
+    {
+      "File": "installers\\HoYoPlay\\HoYoPlay-1.16.1.364.exe",
+      "Bytes": 190821896,
+      "SHA256": "358872DEF101DBC6590CFE0A1F1924CC1FB8D7B1E5AF6BEB1B70B34A29479EBD"
+    },
+    {
+      "File": "installers\\IoTDriver\\iot_v215.exe",
+      "Bytes": 3858952,
+      "SHA256": "CA8145385F781F6F27E4B890C1283783616517A494D97A23376B818B2A652477"
+    },
+    {
+      "File": "installers\\Peace\\PeaceSetup.exe",
+      "Bytes": 55657784,
+      "SHA256": "D007A5EFCBE361EFBE5EC88EEA8EFF6191D0188E8C7111354CBB063FBAC26F2C"
+    },
+    {
+      "File": "installers\\SensorOverlay\\sensor_config.json",
+      "Bytes": 949,
+      "SHA256": "6BC4AF3E6F201ABEA8E5EBD73F2CC2E2931EF5318A883B5EDD3462137AE70FF7"
+    },
+    {
+      "File": "installers\\SensorOverlay\\sensor_history.csv",
+      "Bytes": 4630131,
+      "SHA256": "5294BA8C07B189CCE4D5681DAE3183AA9F1B1EB1E694AAC33F18DCD28FF7DAB4"
+    },
+    {
+      "File": "installers\\SensorOverlay\\SensorOverlay.exe",
+      "Bytes": 76613278,
+      "SHA256": "11662CFC18568BD022A343CCCF6E615DE30E8D26A0B328F088A01D269201CEEE"
+    },
+    {
+      "File": "installers\\SensorOverlay\\SensorOverlay.pdb",
+      "Bytes": 85500,
+      "SHA256": "DCCC79F369893361AF02C0A8FED05679BC86774F90EB2F67EEA1B6455B0EFB6E"
+    },
+    {
+      "File": "installers\\SOURCES.json",
+      "Bytes": 11909,
+      "SHA256": "7DFC2700F3F3CA97623911DDA2F0CE2B0D95B60544E237A767C0A361172FE414"
+    },
+    {
+      "File": "Licenses\\Revo\\revouninstallerpro5.lic",
+      "Bytes": 65794,
+      "SHA256": "FE4BCB4251F77375119A936C80FB36221AF0C5105E840E2E115D47F96CB437C8"
+    },
+    {
+      "File": "Manifests\\EVKey.yaml",
+      "Bytes": 1332,
+      "SHA256": "C5FE651AD9058B9AE2BFFA4A43B57CBB6EA320BFA6D1F055D5FE7E3029177655"
+    },
+    {
+      "File": "Setup-PC.cmd",
+      "Bytes": 1772,
+      "SHA256": "BEBC269B1E7F822483E11B63C84C06022CCE9B6666B877F9B1BF6C589920E37E"
+    },
+    {
+      "File": "Setup-PC.ps1",
+      "Bytes": 290555,
+      "SHA256": "B7383163CE48A8CD002095275DE7DC06C26C6C33B8BD48785DE92DE1BA3D83C1"
+    },
+    {
+      "File": "setup-settings.json",
+      "Bytes": 267,
+      "SHA256": "ABC373886C49CB0435AF5CF11CD242AD62D524125993DB970FC7A52A3AB4862F"
+    },
+    {
+      "File": "Tools\\Bat_lai_GPS.cmd",
+      "Bytes": 956,
+      "SHA256": "B8C9E5A499AED166E5ECA8A290D9290CA8ACE94F2610E31B7E9A6BC25914706F"
+    },
+    {
+      "File": "Tools\\Build-Package.ps1",
+      "Bytes": 11127,
+      "SHA256": "C92C2908B0275C4D282556D8808EA303FB5F61A793AB18A0FC7DE3D2F060BE3D"
+    },
+    {
+      "File": "Tools\\SetUserFTA\\EULA.txt",
+      "Bytes": 4208,
+      "SHA256": "5D68CE1B0BC8B006697F118F4E06FA1AE458808AEFB9D9B4DDA0C9651ACAC054"
+    },
+    {
+      "File": "Tools\\SetUserFTA\\SetUserFTA.exe",
+      "Bytes": 83192,
+      "SHA256": "A4457C4DEE4FA2814D0480B3099088B20F762617D1AC4716F3A6A7E772B7B104"
+    },
+    {
+      "File": "Tools\\SetUserFTA\\SHA256.txt",
+      "Bytes": 81,
+      "SHA256": "59A7FDEFDDBD0CD5CA43E5CAB8CB04AAEB78717BF932E08786694276D54164A2"
+    },
+    {
+      "File": "Tools\\SetUserFTA\\version.txt",
+      "Bytes": 2118,
+      "SHA256": "40D8FBE677A576F8D2F4112973003D9E2727566852128050251E33FE850F6833"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+﻿[19:28:39] STEP  Setup-PC - Windows 11 configuration
+[19:28:39] INFO  Version: 2026.12.14-r1
+[19:28:39] INFO  Computer: DESKTOP-S8745VC
+[19:28:39] INFO  User: KhongKhang
+[19:28:39] INFO  Admin: False  Mode: Plan  Online: True  PowerShell: 5.1.26100.10248
+[19:28:39] INFO  AppMode: Install  Profile: Current  Keys: <profile>
+[19:28:39] INFO  Log: D:\Wd\Setup\Logs\Setup-PC_20261214_192838_17924.log
+[19:28:39] INFO  Backup: D:\Wd\Setup\Backup\20261214_192838
+[19:28:39] INFO  Setup data: D:\Wd\Setup
+[19:28:39] INFO  WD root: D:\Wd
+[19:28:53] WARN  Package check - changed: Setup-PC.ps1
+[19:28:53] OK    winget: C:\Users\KhongKhang\AppData\Local\Microsoft\WindowsApps\winget.exe
+[19:28:53] INFO  Payload folder not present: D:\Wd\Setup\payload
+[19:28:53] STEP  Portable app folders
+[19:28:53] INFO  No portable app folder is present yet.
+[19:28:53] STEP  Backup
+[19:28:53] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[19:28:53] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Roaming\GHelper
+[19:28:53] INFO  G-Helper config: C:\Users\KhongKhang\AppData\Roaming\GHelper\config.json
+[19:28:56] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[19:28:56] INFO  DRYRUN backup folder C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64
+[19:28:56] INFO  DRYRUN export registry HKCU\Software\EVKey
+[19:28:56] INFO  EVKey newest setting.tree: C:\Users\KhongKhang\AppData\Local\Microsoft\WinGet\Packages\lamquangminh.EVKey__DefaultSource\x64\setting.tree
+[19:28:56] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\settings.json
+[19:28:56] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\second-screen-rule.json
+[19:28:57] INFO  DRYRUN backup file C:\Users\KhongKhang\AppData\Roaming\EternalMonitor\remote-config.json
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.7z
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.rar
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.zip
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.7z
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.rar
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\7-Zip.zip
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Sheet.12
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\ASC.Show.12
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\Word Document
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\PDF Document
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.docx
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.xlsx
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.pptx
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.pdf
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Classes\.html
+[19:28:57] INFO  DRYRUN export registry HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+[19:28:57] INFO  DRYRUN: backup would be written to the folder above.
+[19:28:57] STEP  XML overrides (script wins over autounattend.xml)
+[19:30:18] STEP  HEVC playback
+[19:30:27] STEP  Developer components (audit only)
+[19:30:29] STEP  EVKey
+[19:30:31] SKIP  EVKey auto-start is already registered; skipping the install and update check.
+[19:30:33] SKIP  EVKey files are already unblocked.
+[19:30:35] SKIP  EVKey auto-update is already disabled or setting.tree was not found.
+[19:30:35] STEP  Revo license
+[19:30:35] STEP  Power configuration
+[19:30:35] SKIP  Power plan left unchanged (-PowerPlan Keep).
+[19:30:35] INFO  DRYRUN powercfg /hibernate on
+[19:30:35] INFO  DRYRUN power button = hibernate; lid close = do nothing (AC and battery)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowSleepOption = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowHibernateOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowShutDownOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FlyoutMenuSettings :: ShowRestartOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowSleepOption = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowHibernateOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowShutDownOption = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer :: ShowRestartOption = 1 (DWord)
+[19:30:35] OK    Power menu: Sleep hidden; Hibernate, Shut Down and Restart kept.
+[19:30:35] SKIP  Fast Startup left unchanged (-FastStartup Keep).
+[19:30:35] INFO  Known-folder move is handled by the verified Setup step.
+[19:30:35] STEP  Performance and network tweaks
+[19:30:35] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers :: HwSchMode = 2 (DWord)
+[19:30:35] OK    Hardware-accelerated GPU scheduling enabled (requires reboot).
+[19:30:35] INFO  DRYRUN registry HKCU:\System\GameConfigStore :: GameDVR_Enabled = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR :: AppCaptureEnabled = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR :: AllowGameDVR = 0 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\PolicyManager\default\ApplicationManagement\AllowGameDVR :: value = 0 (DWord)
+[19:30:35] OK    Background game recording disabled.
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: SystemResponsiveness = 10 (DWord)
+[19:30:35] INFO  DRYRUN registry HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile :: NetworkThrottlingIndex = 4294967295 (DWord)
+[19:30:35] OK    Multimedia scheduler reserved CPU lowered; network throttling disabled.
+[19:30:35] INFO  DRYRUN registry HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem :: LongPathsEnabled = 1 (DWord)
+[19:30:35] OK    Long paths enabled.
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AllowAutoGameMode = 1 (DWord)
+[19:30:35] INFO  DRYRUN registry HKCU:\Software\Microsoft\GameBar :: AutoGameModeEnabled = 1 (DWord)
+[19:30:35] OK    Game Mode enabled.
+[19:30:35] INFO  Skipped unsafe/placebo tweaks: Defender changes, service removal, Nagle disable, timer resolution hacks.
+[19:30:35] STEP  Classic right-click menu
+[19:30:35] SKIP  Classic context menu is already enabled.
+[19:30:35] STEP  Virtualization and Valorant

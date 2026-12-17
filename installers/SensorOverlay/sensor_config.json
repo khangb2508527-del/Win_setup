@@ -1,0 +1,55 @@
+{
+  "refresh_ms": 250,
+  "smooth_load_alpha_per_sec": 12,
+  "smooth_net_alpha_per_sec": 6,
+  "max_render_fps": 25,
+  "slow_sensor_every": 25,
+  "position": {
+    "right_offset": 0,
+    "top_offset": 0
+  },
+  "displays": {
+    "mode": "selected",
+    "selected_devices": [
+      "\\\\.\\DISPLAY1"
+    ],
+    "positions": {}
+  },
+  "background_alpha": 0,
+  "font_size": 12,
+  "thresholds": {
+    "cpu": {
+      "w1": 60,
+      "w2": 70,
+      "hot": 80,
+      "danger": 90
+    },
+    "gpu": {
+      "w1": 65,
+      "w2": 75,
+      "hot": 83,
+      "danger": 90
+    },
+    "nvme": {
+      "w1": 45,
+      "w2": 55,
+      "hot": 60,
+      "danger": 65
+    },
+    "sata": {
+      "w1": 40,
+      "w2": 45,
+      "hot": 50,
+      "danger": 55
+    }
+  },
+  "modules": {
+    "cpu": true,
+    "gpu": true,
+    "ram": true,
+    "ssd": true,
+    "battery": true,
+    "network": true,
+    "fps": false
+  }
+}
